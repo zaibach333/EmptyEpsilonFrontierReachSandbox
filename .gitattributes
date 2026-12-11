@@ -1,0 +1,3 @@
+# Keep every file byte for byte as committed (the Lua scripts have mixed line endings)
+* -text
+*.ogg binary

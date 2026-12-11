@@ -1,0 +1,9 @@
+# Built by deploy.ps1 and by the release workflow
+install/*.zip
+install/*.zip.tmp
+
+# Piper voice models (about 680 MB, downloadable: see README)
+voice/models/
+
+__pycache__/
+*.pyc

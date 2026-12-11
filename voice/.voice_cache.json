@@ -1,0 +1,3466 @@
+{
+ "pirate_toll_1": {
+  "hash": "b7d4dcb67d64ad7c18d7591020a18b0fe2fc22be",
+  "dur": 3.0
+ },
+ "pirate_toll_2": {
+  "hash": "2b899fc1ea89d4e199273c365f80df37bbc83997",
+  "dur": 3.348
+ },
+ "pirate_toll_3": {
+  "hash": "5b9f53653a531469366766f9f17b4c6da5aa796a",
+  "dur": 2.849
+ },
+ "pirate_toll_4": {
+  "hash": "7f9290e205e0d3b6fd006b3f081b2c1534dde639",
+  "dur": 3.429
+ },
+ "pirate_toll_5": {
+  "hash": "88f57ffaddbc6106a18b37486c7a303dbfa4c106",
+  "dur": 2.768
+ },
+ "pirate_toll_6": {
+  "hash": "b8b6637057e80a66b36d5310f00db5053d38b928",
+  "dur": 2.094
+ },
+ "pirate_claim_1": {
+  "hash": "b564ba64e8568e4988ec0c26616354293fe553b0",
+  "dur": 2.884
+ },
+ "pirate_claim_2": {
+  "hash": "9f99fd1f6fd2a34cab3be6f5b3050665c6f51f41",
+  "dur": 2.698
+ },
+ "pirate_claim_3": {
+  "hash": "9cab1a7c981d7651c56a24df22b275a3d89ca230",
+  "dur": 2.652
+ },
+ "pirate_claim_4": {
+  "hash": "5f1d1cf0a4e8effdc73c41a395e60b0d70a4f429",
+  "dur": 2.048
+ },
+ "pirate_paid_1": {
+  "hash": "ce0d9863759585b70bc974a538af90c3b0379dca",
+  "dur": 1.479
+ },
+ "pirate_paid_2": {
+  "hash": "58ef58a642d12e82d0344a92090b398d797e3461",
+  "dur": 2.779
+ },
+ "pirate_paid_3": {
+  "hash": "0a498f6f6f5385c5e7f816b2c1d3fd62529df291",
+  "dur": 1.618
+ },
+ "pirate_threatened_1": {
+  "hash": "2c89a68ef1e5707ec6f55c3b7bb2853a1518b297",
+  "dur": 1.769
+ },
+ "pirate_threatened_2": {
+  "hash": "7bacbd55577a5b3ce8c9ea40f65f4d88f8e5a91a",
+  "dur": 1.676
+ },
+ "pirate_threatened_3": {
+  "hash": "4a41d3256fcfcc0c67c894db41bffc8f566ef622",
+  "dur": 2.013
+ },
+ "pirate_bluffed_1": {
+  "hash": "ed39c091afc01b77e5d7bd15aceaa413e035b710",
+  "dur": 1.456
+ },
+ "pirate_bluffed_2": {
+  "hash": "dfc667c571e27c7bf68c685cd726d1876b4051a2",
+  "dur": 1.607
+ },
+ "pirate_fight_1": {
+  "hash": "7791e87a9ef499e90cbf6cb6e2ee6c0edf406290",
+  "dur": 0.968
+ },
+ "pirate_fight_2": {
+  "hash": "c7de43a85c6dbe79fbd4b2451fe2f9e4d6e668ae",
+  "dur": 0.817
+ },
+ "pirate_fight_3": {
+  "hash": "0c42e420f3ce38219f1782a88f5cd8d83ae3a2aa",
+  "dur": 1.467
+ },
+ "pirate_fight_4": {
+  "hash": "2d3fb723229f18a79a6e74d59c3a3d8b5423d173",
+  "dur": 1.467
+ },
+ "pirate_surrender_1": {
+  "hash": "a8512fd68ff77f4323142be759145bf1471dd517",
+  "dur": 1.653
+ },
+ "pirate_surrender_2": {
+  "hash": "bf3d362e79c1001128bd967ed973ca3c37ca6dc4",
+  "dur": 1.467
+ },
+ "pirate_surrender_3": {
+  "hash": "f2416ad8bac50f01b830a0137a0064519e9139ef",
+  "dur": 1.7
+ },
+ "pirate_surrender_4": {
+  "hash": "35f0bc975ee9be91df1063e22cd475f65ea88dcf",
+  "dur": 1.502
+ },
+ "pirate_fleeing_1": {
+  "hash": "04599021bc7dd973f492d83745b5a8a04afd94ab",
+  "dur": 1.572
+ },
+ "pirate_fleeing_2": {
+  "hash": "df5c27eb9cfe8310be0958236c4a74c9ede2e1c1",
+  "dur": 1.688
+ },
+ "pirate_busy_1": {
+  "hash": "6380394eeb4537b9c0d248f2eadf77b209ee7e02",
+  "dur": 2.234
+ },
+ "pirate_busy_2": {
+  "hash": "d4783f6cf34cc21eca1ad51c80dab3a9ee47886b",
+  "dur": 1.398
+ },
+ "hunter_hail_1": {
+  "hash": "da50a4db276a34e0b78d7d0fa476883d3685b523",
+  "dur": 3.966
+ },
+ "hunter_hail_2": {
+  "hash": "4d11b126bf0ca60f86e2c017e658bfd269173df1",
+  "dur": 3.653
+ },
+ "hunter_hail_3": {
+  "hash": "d33b2ac3be86d853f68d2ddfe9f738bd0235b987",
+  "dur": 4.732
+ },
+ "hunter_hail_4": {
+  "hash": "2a010361e87aa2fa7ba347653a85e3fc085190b2",
+  "dur": 3.966
+ },
+ "hunter_paid_1": {
+  "hash": "2f7087aedfe27e037109b9b50df63647c3733538",
+  "dur": 2.652
+ },
+ "hunter_paid_2": {
+  "hash": "af36982ec9496361c17fe261f7779b6ffff43fd5",
+  "dur": 3.987
+ },
+ "marshal_inspect_1": {
+  "hash": "38ba3695209bd0bbb311f5e21afad0a6f406fcbb",
+  "dur": 3.313
+ },
+ "marshal_inspect_2": {
+  "hash": "fe2c20d0175a8b5b96f01deabe05a03c205ec2f5",
+  "dur": 3.267
+ },
+ "marshal_inspect_3": {
+  "hash": "ea0df0fcb7a12d1b53d61ababd714385c6e2c1bb",
+  "dur": 2.628
+ },
+ "marshal_inspect_4": {
+  "hash": "6db34bf25206f055132baa9c46e1816646cc31ac",
+  "dur": 2.977
+ },
+ "marshal_clear_1": {
+  "hash": "4e3aa0a2248fe99a2f20da6444f18ca6ec59fbc8",
+  "dur": 1.781
+ },
+ "marshal_clear_2": {
+  "hash": "a97d4490653ceef38d3b8db95db9f7d721e2f6dc",
+  "dur": 2.129
+ },
+ "marshal_caught_1": {
+  "hash": "89ecce54be1a094ba636b0d150f88fc601aca837",
+  "dur": 3.244
+ },
+ "marshal_caught_2": {
+  "hash": "7a31d51f0800977c3a41fb7f5d15daf0f8a4396a",
+  "dur": 2.35
+ },
+ "marshal_pursuit_1": {
+  "hash": "178cd07706d2af24888c7948c0cfd70b2f82188f",
+  "dur": 2.419
+ },
+ "marshal_pursuit_2": {
+  "hash": "c64819e60f270d59d6108fce545433a06fb3340e",
+  "dur": 1.328
+ },
+ "marshal_pursuit_3": {
+  "hash": "5f1b58e8843fbfb408f2a76eee37e66ae4fe4c2f",
+  "dur": 2.129
+ },
+ "combine_retaliate_1": {
+  "hash": "f22df3767c3a7d0603f7eca62e073c5df1060981",
+  "dur": 4.358
+ },
+ "combine_retaliate_2": {
+  "hash": "35b83e026c1a399c3c43c5e57c8c1faa1aa3fdc6",
+  "dur": 4.776
+ },
+ "freighter_ambush_1": {
+  "hash": "993062e5a25e733e6a919bb4aea9fe168f0b0efa",
+  "dur": 1.816
+ },
+ "freighter_ambush_2": {
+  "hash": "13ce20faf46a3cf1c3d7cf39970986a0946fba5f",
+  "dur": 2.117
+ },
+ "freighter_ambush_3": {
+  "hash": "4f4a3bfca24bd9a6dc851228a093fbc99a3f52b0",
+  "dur": 1.131
+ },
+ "drill_start_1": {
+  "hash": "a83046b01cc740314fdf7e1a2a1f2ae539be86ea",
+  "dur": 1.99
+ },
+ "drill_start_2": {
+  "hash": "a9f6425c8518030cf0bc530ed0a665141736af78",
+  "dur": 2.582
+ },
+ "drill_wave_1": {
+  "hash": "8a0d03810a7ba7d80575bc2573e3f5ca088e69e5",
+  "dur": 1.676
+ },
+ "drill_wave_2": {
+  "hash": "77d8863ac26ef32f6cc13d6edf5d572136a43fe6",
+  "dur": 1.258
+ },
+ "drill_wave_3": {
+  "hash": "12fbedfb941d8bd08a45bfafc145e01ea6f55107",
+  "dur": 2.059
+ },
+ "derelict_plea_1": {
+  "hash": "8656851e199285bec9d159d8f844be3c3f538f91",
+  "dur": 3.62
+ },
+ "derelict_plea_2": {
+  "hash": "d9c98975ecdc5fea47af29dc207dff1a06e2d875",
+  "dur": 3.249
+ },
+ "released_1": {
+  "hash": "9d09bc009a5a2a956bf5818555272ccd5aa619ee",
+  "dur": 2.035
+ },
+ "released_2": {
+  "hash": "795e50d4d66971bbd644d684274c71a912431c90",
+  "dur": 1.305
+ },
+ "story_offer_1": {
+  "hash": "39148e6ca24bebf271188f296592c72270d74142",
+  "dur": 12.044
+ },
+ "story_offer_2": {
+  "hash": "faf6ad1f5018760fac625acbe3344eb312723737",
+  "dur": 16.106
+ },
+ "story_offer_3": {
+  "hash": "c28b1a5371d475357f047d011ec25d9760ecddf8",
+  "dur": 12.331
+ },
+ "story_offer_5": {
+  "hash": "79e08528fcb430a8d67048624cc160dcc3df4cac",
+  "dur": 9.419
+ },
+ "story_offer_6": {
+  "hash": "c40597ed5c16ef2d507123457d4cf171b84ce271",
+  "dur": 8.526
+ },
+ "story_accept": {
+  "hash": "06bc5c6720d6f2e5a2188ee13f35cdddb7a416e9",
+  "dur": 3.405
+ },
+ "story_done_1_clue": {
+  "hash": "2b00836c0262ab1f626f54f4c219025daa45079a",
+  "dur": 6.326
+ },
+ "story_done_1": {
+  "hash": "dd42ff1e36b9a98ecd9ae1f469cad08cc4e025e8",
+  "dur": 5.123
+ },
+ "story_done_2": {
+  "hash": "ba475903ad33c968f2d3d02ebf85f4bc4a27821b",
+  "dur": 6.785
+ },
+ "ledger_okafor": {
+  "hash": "9f114dfc5a31354f1cfb54c80a765230ce99d9c8",
+  "dur": 6.813
+ },
+ "ledger_sable": {
+  "hash": "0bf96120033fb72b36f7231e29680217ceb8fbdd",
+  "dur": 4.323
+ },
+ "ledger_halvorsen": {
+  "hash": "be9296aa0e164181b35e0cbf5c20bf2936c8a1a4",
+  "dur": 5.473
+ },
+ "kane_hail": {
+  "hash": "bd5af6df41ff41318b9dbb075d735fc91ab03cf0",
+  "dur": 5.496
+ },
+ "kane_deputy": {
+  "hash": "311e90bfe339bc2102bff18bb301cdabc19f5540",
+  "dur": 1.688
+ },
+ "kane_attack": {
+  "hash": "003d0c0e744366dd0b3a7b45b961f8d7b78a45e4",
+  "dur": 1.363
+ },
+ "kane_lies": {
+  "hash": "bfb0e7e6d3429fc917e522f64c7e7b2f24528d55",
+  "dur": 1.816
+ },
+ "kane_surrender": {
+  "hash": "b3fce575895c7255e5e52acff4f241dcc0e9462f",
+  "dur": 1.421
+ },
+ "kane_free": {
+  "hash": "96b3a6e678536a451fc10a19a8e7d0777f311842",
+  "dur": 2.512
+ },
+ "kane_halvorsen": {
+  "hash": "ee36e6c3e1a7080bf85400e45fff6b58c85dca64",
+  "dur": 3.453
+ },
+ "mallory_hail": {
+  "hash": "a57ac772ce9d2df1a584ee977cd7c09e0d528287",
+  "dur": 8.085
+ },
+ "mallory_ransom": {
+  "hash": "cc658fe04b350da56b3b47103b85aff1cae3876d",
+  "dur": 5.182
+ },
+ "mallory_kane": {
+  "hash": "6c5432dfe5e475dd1f798e7b4212f20aca179f16",
+  "dur": 4.923
+ },
+ "mallory_turned": {
+  "hash": "aa34be262c359e213d549b5d489762480ef1f391",
+  "dur": 5.659
+ },
+ "mallory_threat": {
+  "hash": "bc24b2cbe90f70d609b9f2bd5bc6d044c18e513b",
+  "dur": 2.608
+ },
+ "mallory_fight": {
+  "hash": "e8ab7b38a006740b61ff9e229f2333cf3df57c85",
+  "dur": 1.049
+ },
+ "rally_ready": {
+  "hash": "08676cd5b62e62d22f6455b7fb1b948fc5e2e467",
+  "dur": 2.733
+ },
+ "halvorsen_hail": {
+  "hash": "43c76d648083f1eaed647788a43d7c7c4114d7d6",
+  "dur": 7.946
+ },
+ "halvorsen_mock": {
+  "hash": "03110ebd0855f9af1e7cc29425762855030ebe70",
+  "dur": 5.181
+ },
+ "halvorsen_forgeries": {
+  "hash": "b6923cd350b8416c12b931b5403234497ef1bab1",
+  "dur": 3.348
+ },
+ "halvorsen_surrender": {
+  "hash": "f25cee56d9c4af01ad731087131d6c852fcec304",
+  "dur": 3.245
+ },
+ "halvorsen_refuse": {
+  "hash": "713874d7cb955f546fca20cb427c65e5a9fc3339",
+  "dur": 2.257
+ },
+ "ending_peace": {
+  "hash": "6883ac0a6973c5b11a5d1fbbf09420cd12daaa5c",
+  "dur": 6.367
+ },
+ "ending_war": {
+  "hash": "f58ce745d97de19a9ed24f78477278380449b9c1",
+  "dur": 3.395
+ },
+ "ending_exile": {
+  "hash": "d370d62481efb1f781843a48b57a4ab6e94f5a6f",
+  "dur": 4.521
+ },
+ "epilogue_law": {
+  "hash": "ca341e5e3de9f598a74d4bc709097a56f6752b71",
+  "dur": 6.703
+ },
+ "epilogue_outlaw": {
+  "hash": "4bbab6786725a77ae1d2f812d7c627159025e99d",
+  "dur": 2.35
+ },
+ "epilogue_mercenary": {
+  "hash": "ceaa561bf408fa9a2b837e7201de9ed260739578",
+  "dur": 3.779
+ },
+ "mw_rattler": {
+  "hash": "137dbda50d5ff942f2c28014cb2f788b2f12c1ac",
+  "dur": 1.676
+ },
+ "mw_rattler_run": {
+  "hash": "a9f2c0ccf29670b6e6fe483e2ec0e2938fef4260",
+  "dur": 1.061
+ },
+ "mw_widow": {
+  "hash": "455093ef16d20761e6020806f4f3b1675a331414",
+  "dur": 4.3
+ },
+ "mw_kettle": {
+  "hash": "0f438e33a91e68e5c75d611a00820f8f0fdbff19",
+  "dur": 2.392
+ },
+ "mw_parson": {
+  "hash": "153b5f3ac4b42bd72edbdb7e5af33eb3c25a2be8",
+  "dur": 3.327
+ },
+ "mw_parson_surrender": {
+  "hash": "f6835f40d5188424e07639ac59e5a08366a2472b",
+  "dur": 3.823
+ },
+ "mw_parson_refuse": {
+  "hash": "9d46ed8358d796458fd1233a34b05b21289e81cc",
+  "dur": 2.132
+ },
+ "mw_duchess": {
+  "hash": "7327368964c12fd06cba60095faf90d53deaf24e",
+  "dur": 3.638
+ },
+ "mw_duchess_duel": {
+  "hash": "be2f9731ca0dd863e02781b036b6cce7608f0b34",
+  "dur": 4.428
+ },
+ "mw_ghost": {
+  "hash": "2d67340aced057460bc652ea4c531850bfcb4c2e",
+  "dur": 4.856
+ },
+ "mw_ghost_reinforce": {
+  "hash": "c2b461dbdfd8d0abbc927a809ce9c04b88b0eec8",
+  "dur": 2.298
+ },
+ "pirate_toll_7": {
+  "hash": "cb3d6ea42102f1bc56697f611f1eeb70eeb78e73",
+  "dur": 2.338
+ },
+ "pirate_toll_8": {
+  "hash": "33ae2ef2bb8e2b4a76645bb31d537349a2b7597f",
+  "dur": 2.837
+ },
+ "pirate_toll_9": {
+  "hash": "010f225d3d42a1a13ad19c78b263b8188d33734e",
+  "dur": 2.733
+ },
+ "pirate_toll_10": {
+  "hash": "9f827478926c1e1f177b792d41b8721664320fe4",
+  "dur": 2.977
+ },
+ "pirate_toll_11": {
+  "hash": "171256cac25febbe2d63e272a9e401987705e0eb",
+  "dur": 2.315
+ },
+ "pirate_toll_12": {
+  "hash": "b1e66767789690bbf29aa8d3cff49893bf992ba5",
+  "dur": 2.326
+ },
+ "pirate_claim_5": {
+  "hash": "e1966e11b0a293ad208d25056d13920e304f1c0d",
+  "dur": 1.955
+ },
+ "pirate_claim_6": {
+  "hash": "2405d65da66ca60d5fa1eb8917e7e1b12a1c7176",
+  "dur": 2.837
+ },
+ "pirate_claim_7": {
+  "hash": "6b38863bf41319e9f9dc8a836d191b2d5f351950",
+  "dur": 2.048
+ },
+ "pirate_claim_8": {
+  "hash": "d016fb556566421509214e4c99e93864c8bee512",
+  "dur": 2.628
+ },
+ "pirate_paid_4": {
+  "hash": "0a35d283671c1c7f3a022f0401778d66cd776a85",
+  "dur": 2.408
+ },
+ "pirate_paid_5": {
+  "hash": "cf9878e8679210ad1ea60773d6e42edb99be5aa5",
+  "dur": 2.129
+ },
+ "pirate_paid_6": {
+  "hash": "f1aae550dd767d9f23013bac679ba6ee122be96a",
+  "dur": 1.723
+ },
+ "pirate_paid_7": {
+  "hash": "ae8247a70e8b481aa0cf62f4c01669afd3585128",
+  "dur": 2.477
+ },
+ "pirate_threatened_4": {
+  "hash": "93ab1ba44e170b799aec996ade97e15b89dd35ad",
+  "dur": 1.293
+ },
+ "pirate_threatened_5": {
+  "hash": "fbbef61507a677f8ec9a4ca8e690c6b54069590e",
+  "dur": 2.535
+ },
+ "pirate_threatened_6": {
+  "hash": "dfb3d0189f9d2a99deb7d0d2c887deca2fb77ee3",
+  "dur": 1.456
+ },
+ "pirate_bluffed_3": {
+  "hash": "1bcacde6a909bff3cb00465a06eb650f5717cc01",
+  "dur": 2.164
+ },
+ "pirate_bluffed_4": {
+  "hash": "a095298d85a4fc93d31b9da08793c605ae57ae21",
+  "dur": 2.431
+ },
+ "pirate_bluffed_5": {
+  "hash": "01044cda13c524e685a426db7cc456018f563256",
+  "dur": 1.235
+ },
+ "pirate_fight_5": {
+  "hash": "25550e8cf707a5c069bb516813c23458be50adaf",
+  "dur": 1.119
+ },
+ "pirate_fight_6": {
+  "hash": "8a12c3f5b53e2eb0fd8229af00d2a097a8d880ea",
+  "dur": 0.945
+ },
+ "pirate_fight_7": {
+  "hash": "d77c9a417952b8bcaabb5afef280841fb53a2c62",
+  "dur": 2.593
+ },
+ "pirate_fight_8": {
+  "hash": "5e64185b46f2004c965a1f8eb94b7da414b69e32",
+  "dur": 0.875
+ },
+ "pirate_surrender_5": {
+  "hash": "86753df0998d5e287b16b987ad50b1620082a11c",
+  "dur": 1.885
+ },
+ "pirate_surrender_6": {
+  "hash": "390f29118ea52ca9d9ddae9f8429bce8cbeca221",
+  "dur": 1.63
+ },
+ "pirate_surrender_7": {
+  "hash": "3240d092c57dbe3f0894b753c5bc4fee6cb609d2",
+  "dur": 1.874
+ },
+ "pirate_surrender_8": {
+  "hash": "5c1a8457c734ca5b59f254e51f617b06dec36c75",
+  "dur": 1.792
+ },
+ "pirate_fleeing_3": {
+  "hash": "0fd65dcb4e8972fc3e678e689085fd45f364810e",
+  "dur": 1.305
+ },
+ "pirate_fleeing_4": {
+  "hash": "8239aeea08035a7f354cc8695f770b930fa0534d",
+  "dur": 2.338
+ },
+ "pirate_busy_3": {
+  "hash": "f4254459f6cfda03a38d66b91a98dcd7d21efe21",
+  "dur": 1.607
+ },
+ "pirate_busy_4": {
+  "hash": "93bae4b3c10dfa9421842ac38d93c8e056e4090f",
+  "dur": 1.85
+ },
+ "pirate_busy_5": {
+  "hash": "3b4b1ecd6d15a2f9a770f465973c6432abfd5565",
+  "dur": 1.583
+ },
+ "hunter_hail_5": {
+  "hash": "0737754a40f2dabead2d09b02d54d36206fc3c1d",
+  "dur": 4.198
+ },
+ "hunter_hail_6": {
+  "hash": "d89c0ee7cdcbee319b34e7d6519f3c8895664b58",
+  "dur": 3.92
+ },
+ "hunter_hail_7": {
+  "hash": "f1221e051fe7b3bb1d6d2ada47a7d8b30c2f837b",
+  "dur": 4.094
+ },
+ "hunter_hail_8": {
+  "hash": "9c521e83d2deb087099cbd1a2bf7980c32c66b91",
+  "dur": 4.024
+ },
+ "hunter_paid_3": {
+  "hash": "619c90041456fb179d77979bc048db7fce88781d",
+  "dur": 3.406
+ },
+ "hunter_paid_4": {
+  "hash": "4d7f620c8d7a47f90410b1319ffac6768109c54a",
+  "dur": 3.836
+ },
+ "marshal_inspect_5": {
+  "hash": "4b3dea8dc911a77d17452db7da7ef7bc912443b9",
+  "dur": 3.232
+ },
+ "marshal_inspect_6": {
+  "hash": "6ef75315b3b05617a114eb196dc76e97ed287bce",
+  "dur": 3.511
+ },
+ "marshal_inspect_7": {
+  "hash": "12f08723f102912682600ac0e69e85287c62d0fb",
+  "dur": 3.278
+ },
+ "marshal_inspect_8": {
+  "hash": "9053e75a02b5169b54040d4a0401c1bc1e8fe093",
+  "dur": 2.884
+ },
+ "marshal_clear_3": {
+  "hash": "7d3d72ca9a3e7d6cd2a7278583c9ff75011613a5",
+  "dur": 1.99
+ },
+ "marshal_clear_4": {
+  "hash": "13f4ae5008bad95e4ee315af4cd7694fe880dfe1",
+  "dur": 2.907
+ },
+ "marshal_clear_5": {
+  "hash": "e0b7dbb7417bffc39eb3619a3ab7f4fd56ceef27",
+  "dur": 2.535
+ },
+ "marshal_caught_3": {
+  "hash": "90ec9aaff1972e7ec1ac85ce0bea65ded3f06ed5",
+  "dur": 2.698
+ },
+ "marshal_caught_4": {
+  "hash": "cace176bb83136cca5235b0347f7ecccc03e8008",
+  "dur": 3.151
+ },
+ "marshal_caught_5": {
+  "hash": "88d7a3793f846ffdf1a8aa96568b51a9455e4e02",
+  "dur": 1.502
+ },
+ "marshal_pursuit_4": {
+  "hash": "518e1a21e290813110a2df2cbec1bf4c1716b783",
+  "dur": 2.721
+ },
+ "marshal_pursuit_5": {
+  "hash": "c1448c34eadacaaea32a237ba60d847e205a75cf",
+  "dur": 1.85
+ },
+ "marshal_pursuit_6": {
+  "hash": "66b61859c530b20d8ac399527d8e13d2aa965ade",
+  "dur": 2.071
+ },
+ "freighter_ambush_4": {
+  "hash": "20777ae629e3626d637c770f8a31c2eb6d9b5a08",
+  "dur": 1.305
+ },
+ "freighter_ambush_5": {
+  "hash": "63673a73e25fc89db05d40f7bc2aad21168f1df0",
+  "dur": 2.106
+ },
+ "freighter_ambush_6": {
+  "hash": "476280b397e3b17817142f598dcb73d116fb56fa",
+  "dur": 2.001
+ },
+ "freighter_ambush_7": {
+  "hash": "b422b43623735f885dc38c14a0cc7cab20709c24",
+  "dur": 1.885
+ },
+ "drill_start_3": {
+  "hash": "e4ddf49e0c2a029b9670cf8fd44d9245da7e8098",
+  "dur": 2.152
+ },
+ "drill_start_4": {
+  "hash": "8b19c72629e9a2b7c19563198a24c4ed04966f28",
+  "dur": 2.292
+ },
+ "drill_wave_4": {
+  "hash": "efc3a8237c9f9e299616dc1a21d29e7f8e6444d5",
+  "dur": 1.56
+ },
+ "drill_wave_5": {
+  "hash": "c819b45fd351dc0463b5a30dc3604346dc3ff4b5",
+  "dur": 1.63
+ },
+ "drill_wave_6": {
+  "hash": "3a8d346296f59fb187959e4191016a2329916977",
+  "dur": 1.618
+ },
+ "drill_wave_7": {
+  "hash": "30fbf6c8db7975ca94117e67bceb12e7c9cf0784",
+  "dur": 1.363
+ },
+ "derelict_plea_3": {
+  "hash": "eb54bc3ed9e67972470055634951d74ec7ea28d8",
+  "dur": 2.271
+ },
+ "derelict_plea_4": {
+  "hash": "9856a9e8766b703a7220e02314efec5d9d76cee1",
+  "dur": 2.213
+ },
+ "derelict_plea_5": {
+  "hash": "21310540765c0d677ad228343181a079c5d3e579",
+  "dur": 2.956
+ },
+ "released_3": {
+  "hash": "5e8333e14c7a2ce02670a4e2b6d3a2ff29fcb75e",
+  "dur": 1.258
+ },
+ "released_4": {
+  "hash": "36367f64accea05959a7994d1b03ea76b770eaf5",
+  "dur": 2.0
+ },
+ "released_5": {
+  "hash": "c6c47281ac2d18f0929fcbbecbf82c0d558aef05",
+  "dur": 2.105
+ },
+ "combine_retaliate_3": {
+  "hash": "65d868b7765e2ffd43c750a9ae2637ff2ffdf5c7",
+  "dur": 3.418
+ },
+ "combine_retaliate_4": {
+  "hash": "0eded934316252807c51111d98e8fb6d52ccc208",
+  "dur": 3.615
+ },
+ "pirate_haggle_win_1": {
+  "hash": "2626fe0ddaead6bfde21131cb6c105405368f5e5",
+  "dur": 2.509
+ },
+ "pirate_haggle_win_2": {
+  "hash": "750f421ef219c88a35a37912eaaff5b95f1f83c9",
+  "dur": 2.314
+ },
+ "pirate_haggle_win_3": {
+  "hash": "cbebd34993a1b0af9b67dbe6e0505bf42d427e40",
+  "dur": 2.14
+ },
+ "pirate_haggle_lose_1": {
+  "hash": "e1656caa515117d496aa25a1cfca87f95d20822f",
+  "dur": 1.99
+ },
+ "pirate_haggle_lose_2": {
+  "hash": "3d550b483d685630cdd17fddcecccf00b6824d2e",
+  "dur": 2.431
+ },
+ "pirate_haggle_lose_3": {
+  "hash": "db66f455aad90c1a39382fd629b924b1ef604118",
+  "dur": 2.036
+ },
+ "pirate_bluff_fail_1": {
+  "hash": "c8dd5870d8d4f198cfc8f5baa0fb72bf3681e26a",
+  "dur": 2.199
+ },
+ "pirate_bluff_fail_2": {
+  "hash": "f5e68c59c6d1081b1ced3ade9edca02fbb48ca7e",
+  "dur": 1.85
+ },
+ "pirate_bluff_fail_3": {
+  "hash": "5c460f3fa8b647af3527153910e79ca20a8e4acf",
+  "dur": 1.641
+ },
+ "pirate_threat_fail_1": {
+  "hash": "ecaad04294458a43c9a83e0430453ca85b270c2d",
+  "dur": 1.85
+ },
+ "pirate_threat_fail_2": {
+  "hash": "51fdb7d10f8e574f4180758dddb4f146416dc8e1",
+  "dur": 1.862
+ },
+ "pirate_threat_fail_3": {
+  "hash": "25d889cd2d0c95a888e873f7e5e015587cb7198a",
+  "dur": 1.502
+ },
+ "pirate_refuse_surrender_1": {
+  "hash": "7ec0cdfe6874ab2376b6bbf6da60f53c614f815f",
+  "dur": 1.374
+ },
+ "pirate_refuse_surrender_2": {
+  "hash": "83b8b49434a681b05c2cddc72a93f2ed1a252021",
+  "dur": 1.409
+ },
+ "pirate_refuse_surrender_3": {
+  "hash": "2448f2f3203720f7ba230bade8d4f69b5470d313",
+  "dur": 1.491
+ },
+ "pirate_refuse_surrender_4": {
+  "hash": "f4d32cb50623231ba0726f5de46d9630f7afb566",
+  "dur": 1.165
+ },
+ "pirate_friends_1": {
+  "hash": "df7f116d954363787302c4abf9a315a186114368",
+  "dur": 2.443
+ },
+ "pirate_friends_2": {
+  "hash": "3e962b445f1afd227759dca5e5c34486cd0aaaf0",
+  "dur": 2.326
+ },
+ "pirate_cargo_1": {
+  "hash": "38f545f99104063a0451d463a634ae7eee73b963",
+  "dur": 1.781
+ },
+ "pirate_cargo_2": {
+  "hash": "d7d46f98541f90276988d9f6bfd1aa422b4adaac",
+  "dur": 1.967
+ },
+ "hunter_threatened_1": {
+  "hash": "14cc820ed58e2519df969d02058b3983f3dde08e",
+  "dur": 3.266
+ },
+ "hunter_threatened_2": {
+  "hash": "95987c709eb6b54d1e9fffb1a72b19174c0a6ad6",
+  "dur": 2.582
+ },
+ "hunter_threatened_3": {
+  "hash": "1c7084c8a4eee26ba5503a73930cc8ad0eef5cc7",
+  "dur": 3.127
+ },
+ "bounty_hail_1": {
+  "hash": "486d121dc699c304b59a7dca7a49eb93f0b9acca",
+  "dur": 3.368
+ },
+ "bounty_hail_2": {
+  "hash": "efbf867b31dd0fdc39f65303962d8c2486f82227",
+  "dur": 3.172
+ },
+ "bounty_hail_3": {
+  "hash": "60b67abf9180cc29d04c436551862c4b29ebc63a",
+  "dur": 2.812
+ },
+ "bounty_hail_4": {
+  "hash": "e7641ac6e4c96e25d6a3f2fc5f14fe686572c792",
+  "dur": 3.091
+ },
+ "bounty_bribed_1": {
+  "hash": "ec81f24ca2bb0d5f992477589bf17f1bb72e3fca",
+  "dur": 1.827
+ },
+ "bounty_bribed_2": {
+  "hash": "4268409ca28177d736cc519da91c532d8b88321f",
+  "dur": 1.723
+ },
+ "surrendered_plea_1": {
+  "hash": "5c7df7731d7d3279e7d3fdd05b8b0f1dc404b9dc",
+  "dur": 3.377
+ },
+ "surrendered_plea_2": {
+  "hash": "be44cf46f23b509ff4c9121b27bb405ca264718a",
+  "dur": 2.724
+ },
+ "surrendered_plea_3": {
+  "hash": "fd18cc0e9ad2e8cd66e3b94ddb25b87b8725b38c",
+  "dur": 2.201
+ },
+ "boarded_1": {
+  "hash": "0fad595a61a72a9b0149dca3eed7d6d00f9639e4",
+  "dur": 2.305
+ },
+ "boarded_2": {
+  "hash": "1e69bbc6c339b2b1507eca42add714fcc32b8c89",
+  "dur": 2.166
+ },
+ "marshal_bribe_ok_1": {
+  "hash": "dadd980f3ba8673fe13631fa8af3939d8820d07a",
+  "dur": 3.244
+ },
+ "marshal_bribe_ok_2": {
+  "hash": "62a02222c60873b9c015ac05968816039974c15e",
+  "dur": 2.988
+ },
+ "marshal_bribe_fail_1": {
+  "hash": "44d1b5021ed7bd2bbb42f45b129613aacbf70d74",
+  "dur": 2.698
+ },
+ "marshal_bribe_fail_2": {
+  "hash": "8a545c106221b65fc3b34a6a7748818b7bbe1065",
+  "dur": 2.268
+ },
+ "marshal_official_1": {
+  "hash": "f7789a1fccbea872a2f6304ece1e4013f1a3104e",
+  "dur": 1.989
+ },
+ "marshal_official_2": {
+  "hash": "d8b2aa2f7ebb947d90185066ca0b103b585ee13b",
+  "dur": 2.466
+ },
+ "marshal_hail_1": {
+  "hash": "24bab27799c1ca19b814cfdf610a551736d75d53",
+  "dur": 2.592
+ },
+ "marshal_hail_2": {
+  "hash": "f4a632f3ce51a2b0db7c317962b2e77073abb964",
+  "dur": 3.103
+ },
+ "marshal_hail_3": {
+  "hash": "b506b150f5267ccb8682aa5c19781498d384fc8d",
+  "dur": 2.859
+ },
+ "marshal_hail_4": {
+  "hash": "08e0b8f8eeaaaf065de4f011fe3895956a38fb05",
+  "dur": 2.72
+ },
+ "marshal_posse_1": {
+  "hash": "5e435c1481f0f8970d4b15e665556eaab76a7578",
+  "dur": 3.406
+ },
+ "marshal_posse_2": {
+  "hash": "260dfd31701273d5158d64630844a5277ede770b",
+  "dur": 3.859
+ },
+ "marshal_posse_3": {
+  "hash": "315742d2990a209dead41e5f9516862eeb8b7703",
+  "dur": 3.383
+ },
+ "marshal_bulletin_1": {
+  "hash": "7cda268de74aac95fe5dd2556e70200b5633e773",
+  "dur": 6.541
+ },
+ "marshal_bulletin_2": {
+  "hash": "a5cdd9da65631808873980fc6f364b0641fa0270",
+  "dur": 5.171
+ },
+ "marshal_bulletin_3": {
+  "hash": "9787ecfd0274ae2b23a998d7f13e9464f769601f",
+  "dur": 6.32
+ },
+ "station_free_1": {
+  "hash": "b618983a0ed23f8c77ba774c533b2ce3c3dc9fb3",
+  "dur": 3.186
+ },
+ "station_free_2": {
+  "hash": "544933cd018e9164473947297d7b05fd03abed04",
+  "dur": 2.71
+ },
+ "station_free_3": {
+  "hash": "5e41d3dc91108d1ee3b64456a6e74a13e48380f3",
+  "dur": 3.94
+ },
+ "station_free_4": {
+  "hash": "2536b650961d47aea7a4fd841748c299871fbc25",
+  "dur": 1.85
+ },
+ "station_free_5": {
+  "hash": "ff2eb83cbc747f716fbf92c726e83dc0316681e2",
+  "dur": 3.987
+ },
+ "station_marshals_1": {
+  "hash": "52d7e8bbb0ad3041dfbb328c89c74b3efd36bfed",
+  "dur": 2.174
+ },
+ "station_marshals_2": {
+  "hash": "a5f934be151d4f536a47c09ce76a2daee669edcd",
+  "dur": 2.221
+ },
+ "station_marshals_3": {
+  "hash": "de2de1f6507fbc43c6c2b7100f2025be0af6416f",
+  "dur": 2.139
+ },
+ "station_marshals_4": {
+  "hash": "a7ccdda33ebf393698d59f5e45629525353a0047",
+  "dur": 2.534
+ },
+ "station_marshals_5": {
+  "hash": "24aac346a45c83ae94531f0deb2c1f77b0842db7",
+  "dur": 2.116
+ },
+ "station_homestead_1": {
+  "hash": "e02bd5116b79c7512c5a27b227873ac8f138f74e",
+  "dur": 3.487
+ },
+ "station_homestead_2": {
+  "hash": "035cb8fefe3a1037f2909fa90326654496436912",
+  "dur": 3.232
+ },
+ "station_homestead_3": {
+  "hash": "f4ec99c04fd3bbe1f823b04270d9ea433e87e8ca",
+  "dur": 3.104
+ },
+ "station_homestead_4": {
+  "hash": "bfaf98cd3cb21646c4a6a78fa82cfd00e4f77f14",
+  "dur": 2.837
+ },
+ "station_homestead_5": {
+  "hash": "015e4897a180c9279a355f805e30016e4047b5c6",
+  "dur": 2.849
+ },
+ "station_combine_1": {
+  "hash": "f8adde47d3469a3838250d960b3b5e82b5d0a747",
+  "dur": 3.464
+ },
+ "station_combine_2": {
+  "hash": "de412a0379321667cf0e023da97724d26ca33199",
+  "dur": 4.625
+ },
+ "station_combine_3": {
+  "hash": "32bb75d6bba26c3f4db9b7d13d057d1fb6a260e8",
+  "dur": 2.628
+ },
+ "station_combine_4": {
+  "hash": "aa7aba986ae6ea6559c8e6df0dfa2a3ed589d31f",
+  "dur": 4.869
+ },
+ "station_combine_5": {
+  "hash": "8a8b142e9dd2bd447f628d8a2286898a28d600ce",
+  "dur": 2.756
+ },
+ "station_devils_1": {
+  "hash": "15552aeaddf76ea040e9c8336917ace6537f3d03",
+  "dur": 3.046
+ },
+ "station_devils_2": {
+  "hash": "b9b330a278b83b72237f5c2b2975c6d60e627a2c",
+  "dur": 1.711
+ },
+ "station_devils_3": {
+  "hash": "a54ef31c609351f4fc2370cbd6a7d5f3cc2cf7dc",
+  "dur": 2.953
+ },
+ "station_devils_4": {
+  "hash": "4f3fe01f5efe7c5591d91c6d36cdc3daa0b87c6d",
+  "dur": 2.477
+ },
+ "station_redjacks_1": {
+  "hash": "9faf0399a4a6b74fe1a0473933da76e884f73858",
+  "dur": 3.102
+ },
+ "station_redjacks_2": {
+  "hash": "44cf072281337b2bf5014e2601b41ff07b429ffc",
+  "dur": 2.408
+ },
+ "station_redjacks_3": {
+  "hash": "405de153a8eaa7dae784b3545096be43e13bda23",
+  "dur": 2.837
+ },
+ "station_hostile_1": {
+  "hash": "0364aee03b406bfee0a1b8a929d22ff5aef34761",
+  "dur": 2.117
+ },
+ "station_hostile_2": {
+  "hash": "471fda214ca21fe51aaccffe23ff9406857dd3e8",
+  "dur": 1.723
+ },
+ "station_hostile_3": {
+  "hash": "872cda61876572774a5c84e92598f902ea4a69ad",
+  "dur": 2.338
+ },
+ "station_hostile_4": {
+  "hash": "0e3a0895e4ae795bd5736756d3f5fa72eeed50b0",
+  "dur": 1.467
+ },
+ "station_jobs_1": {
+  "hash": "d1e2d49d703640b1e6581c23c4e2308da39b1416",
+  "dur": 1.967
+ },
+ "station_jobs_2": {
+  "hash": "b65bf5df6448ace51506a59bb4aa527d75736132",
+  "dur": 2.535
+ },
+ "station_jobs_3": {
+  "hash": "cf481b267f4dae1c759e8e018f25a957f897a902",
+  "dur": 1.583
+ },
+ "station_jobs_4": {
+  "hash": "3344dbbbac249e5f2543620c61ea722728525518",
+  "dur": 2.245
+ },
+ "job_accept_1": {
+  "hash": "fce12d9c373a2dc9a2893505153fd68339048f31",
+  "dur": 1.641
+ },
+ "job_accept_2": {
+  "hash": "c42064bc029dd736e4ccecfc0b6ee92e042d2a78",
+  "dur": 3.035
+ },
+ "job_accept_3": {
+  "hash": "c2fc335690c054223fd852aa593827d1a9fca6a9",
+  "dur": 1.816
+ },
+ "job_accept_4": {
+  "hash": "b594788309c035b7626ec00c1e283ae49a69693c",
+  "dur": 1.723
+ },
+ "job_accept_5": {
+  "hash": "3c7402ac6f69e88f18e3330c0dd658e4300e41ce",
+  "dur": 1.572
+ },
+ "shipyard_sale_1": {
+  "hash": "5705353ad18041d1708b551bdc0c2293657c0eb7",
+  "dur": 3.371
+ },
+ "shipyard_sale_2": {
+  "hash": "a949d5cd8eed2258fd27bb0bf326de78d4883e25",
+  "dur": 2.872
+ },
+ "shipyard_sale_3": {
+  "hash": "fba8dfc6e72a549eec00997dd0b6d39e100ff1fd",
+  "dur": 2.907
+ },
+ "shipyard_refuse_1": {
+  "hash": "f4e4d7323ebfcd054097201925fcf695e267e2b9",
+  "dur": 2.558
+ },
+ "shipyard_refuse_2": {
+  "hash": "8e2a841c79f48df515d84ed1cd3169b3207f93bb",
+  "dur": 2.361
+ },
+ "faction_donation_1": {
+  "hash": "3d55a005bc226bb46d5b52e5d55cd76051fa6dd0",
+  "dur": 2.743
+ },
+ "faction_donation_2": {
+  "hash": "b7e61bf2439d3d505e2910caa1fed55580b84e39",
+  "dur": 2.292
+ },
+ "faction_donation_3": {
+  "hash": "5b7e79f050dc2d5c72b6580eec3db4e697d70d3b",
+  "dur": 1.549
+ },
+ "reparations_1": {
+  "hash": "4004b8c8763b0db5b3dcb10812fe19bdd3f9417a",
+  "dur": 5.644
+ },
+ "reparations_2": {
+  "hash": "a0a539a4cfabe5f7b8e96cdfa264a8b4016cd35c",
+  "dur": 3.799
+ },
+ "customs_search_1": {
+  "hash": "04b418417661f893e74d56196f9f98a1e324ff39",
+  "dur": 2.406
+ },
+ "customs_search_2": {
+  "hash": "7448af49baf29485c835a73ba6d2b7e92f9702ce",
+  "dur": 2.964
+ },
+ "customs_clear_1": {
+  "hash": "91c4a727b62ea81d240a92f43f2dea1e5cef99dd",
+  "dur": 2.418
+ },
+ "customs_clear_2": {
+  "hash": "f4ce1b0f50e5a1ff19ae61f0c27cc413e123c301",
+  "dur": 2.023
+ },
+ "warrant_settled_1": {
+  "hash": "e8393e6574e4ff0fdd4c4a75de3ed448deb28896",
+  "dur": 2.221
+ },
+ "warrant_settled_2": {
+  "hash": "104ab8e0a9610460a5e64735843785dfa9100735",
+  "dur": 1.954
+ },
+ "broker_cleared_1": {
+  "hash": "87f52bda7a93eba489409c4013a05fb3d6102c78",
+  "dur": 3.708
+ },
+ "broker_cleared_2": {
+  "hash": "a0b36247624f233aa2c739e83e7a371a304030b4",
+  "dur": 3.522
+ },
+ "black_market_1": {
+  "hash": "4282e28625228cf242412796918dfec4582af9c5",
+  "dur": 3.232
+ },
+ "black_market_2": {
+  "hash": "522ccac8e4f4f60b10b6abdeee59ebdf3d578670",
+  "dur": 2.501
+ },
+ "most_wanted_board_1": {
+  "hash": "d45b7892b8bc06e7f7b024c943139b00efdf1746",
+  "dur": 2.596
+ },
+ "most_wanted_board_2": {
+  "hash": "6e9409c4f7004f1b5c62711e776652f4c92be006",
+  "dur": 2.933
+ },
+ "trader_hail_1": {
+  "hash": "2759a0f4ebb27252a18c684de483098dd2917eaa",
+  "dur": 1.874
+ },
+ "trader_hail_2": {
+  "hash": "378280f50972e4fb0064f98c29a1f5ff9677c36b",
+  "dur": 2.884
+ },
+ "trader_hail_3": {
+  "hash": "9784375a0361eeefa56ceb24ab4156b602ddab64",
+  "dur": 2.733
+ },
+ "trader_hail_4": {
+  "hash": "27e2012b215e2862f2eb56b4cb44ec1d1773f589",
+  "dur": 3.302
+ },
+ "trader_hail_5": {
+  "hash": "aca36e04642161c5c1e78b0800dcd03773718e82",
+  "dur": 2.373
+ },
+ "trader_hail_6": {
+  "hash": "cf56eb18bd92d1a07c77c93bdffe9de73cc041ea",
+  "dur": 3.151
+ },
+ "combine_hail_1": {
+  "hash": "c81ca0a8b8f9097934a8df9d6bfb14634e1f4229",
+  "dur": 2.698
+ },
+ "combine_hail_2": {
+  "hash": "a61a3622f5a725c240ff60aa0cd94fc61c17daf5",
+  "dur": 4.138
+ },
+ "combine_hail_3": {
+  "hash": "6923cc5f5be265e35f2f6ff208bfaa88c3b170db",
+  "dur": 3.0
+ },
+ "homestead_hail_1": {
+  "hash": "366b4a13da7f75e7d006ffeb93421f78343efa0e",
+  "dur": 2.628
+ },
+ "homestead_hail_2": {
+  "hash": "e80a2131f97dfc8444964cf91bc0231110bbccd8",
+  "dur": 2.373
+ },
+ "homestead_hail_3": {
+  "hash": "c29d3839f6cc297f32834577f2471f9a0dc51944",
+  "dur": 2.814
+ },
+ "devils_hail_1": {
+  "hash": "a1945e32adde014ef2fa37eda1f75bf925906f9a",
+  "dur": 3.081
+ },
+ "devils_hail_2": {
+  "hash": "eec05a2f112acdc6f93f46d96d42eb52450e483c",
+  "dur": 2.919
+ },
+ "devils_hail_3": {
+  "hash": "c159f434a7d979c82ec7c31d51bf98525ade2997",
+  "dur": 3.824
+ },
+ "escort_depart_1": {
+  "hash": "4eda73a7157594c6421e3b3e30b79e5f2993d733",
+  "dur": 2.675
+ },
+ "escort_depart_2": {
+  "hash": "d544ec04a90f7b335155cf15af135a73e5585d81",
+  "dur": 2.106
+ },
+ "escort_status_1": {
+  "hash": "35797ecd778a563a35a8ff007f92e4c4612c71f3",
+  "dur": 1.85
+ },
+ "escort_status_2": {
+  "hash": "b1b1292df963dc8271cb494e769414bc96ce9ee3",
+  "dur": 1.258
+ },
+ "escort_status_3": {
+  "hash": "d9f2597a46e0c8f2a1b9026236274863f20ce699",
+  "dur": 2.152
+ },
+ "escort_status_4": {
+  "hash": "5f0bceaa57d3d6753fe8dd5df83e70708d0a5ade",
+  "dur": 1.908
+ },
+ "escort_hold_1": {
+  "hash": "40119c43e62963866e400db717f8d29304945223",
+  "dur": 1.862
+ },
+ "escort_hold_2": {
+  "hash": "7aaf6b83dd3654e0731b55ba5a9d582fc3fc5913",
+  "dur": 1.746
+ },
+ "escort_resume_1": {
+  "hash": "dbbf87e79555449b48863a7c119c39b9d6054673",
+  "dur": 0.98
+ },
+ "escort_resume_2": {
+  "hash": "116d85ed862bdf94f3260feeebf4d56a1cfdc2fe",
+  "dur": 1.223
+ },
+ "escort_arrive_1": {
+  "hash": "ab63e97d95a6cb8a73502282bcda8c3f244c96ea",
+  "dur": 1.676
+ },
+ "escort_arrive_2": {
+  "hash": "6b2b34dbfaaca06831c21660f4f6e55fa2ded1e2",
+  "dur": 1.897
+ },
+ "miner_status_1": {
+  "hash": "1ef420463ab52028d61c83276436a097d213be03",
+  "dur": 2.222
+ },
+ "miner_status_2": {
+  "hash": "8d0f96d8578c3e7bc56a23d86094fa63426871cf",
+  "dur": 1.641
+ },
+ "miner_status_3": {
+  "hash": "36219e9a29a0e4487c2bab24d6e480e39cc92a31",
+  "dur": 2.048
+ },
+ "miner_paused_1": {
+  "hash": "b945836a97d4beccf1828ddfdaf87f0eb122cbed",
+  "dur": 2.222
+ },
+ "miner_paused_2": {
+  "hash": "6097098211aa936237aafcdefcf069cf7526f925",
+  "dur": 1.607
+ },
+ "miner_paused_3": {
+  "hash": "e9699ff876ad36f8a0e27f72fbec3aa984025371",
+  "dur": 1.908
+ },
+ "drill_done_1": {
+  "hash": "8e573eecff0cfc5ecce4c22b77b5fb8805b4b5d0",
+  "dur": 1.85
+ },
+ "drill_done_2": {
+  "hash": "05afe4425bf65d12680c3f0f7546ab02efd01d9a",
+  "dur": 1.7
+ },
+ "derelict_rescued_1": {
+  "hash": "5bd9fec6e831df09624cb0ce3e1f9c9f5d2e544d",
+  "dur": 2.684
+ },
+ "derelict_rescued_2": {
+  "hash": "6ae853b193a909e37eba1c08d2c35e683b9e1c3c",
+  "dur": 1.942
+ },
+ "hauler_hail_1": {
+  "hash": "754a3cedd6a978adac12584631e990b577ebd5d7",
+  "dur": 4.103
+ },
+ "hauler_hail_2": {
+  "hash": "c11577f743bf5aab7df2cdb443e3b3fb279d3de7",
+  "dur": 2.512
+ },
+ "hauler_dump_1": {
+  "hash": "8f0207a7ffb2eff50f57c7cc2c7b9ace2ca2656a",
+  "dur": 2.884
+ },
+ "hauler_dump_2": {
+  "hash": "a57c4a5aa479dbd76b91eb1abc14f7cf438ecae6",
+  "dur": 2.187
+ },
+ "hauler_refuse_1": {
+  "hash": "9605551d3c60b90d0b9feaf99eecf45c905c97b2",
+  "dur": 1.235
+ },
+ "hauler_refuse_2": {
+  "hash": "8cab5620fe34c60932253a22986ea302f14d31fb",
+  "dur": 2.338
+ },
+ "salvage_1": {
+  "hash": "64a705d898b68227a4d5a8739a3146bd7f279bc3",
+  "dur": 3.186
+ },
+ "salvage_2": {
+  "hash": "a7c3e69efe865eb51591b2b88b2856a13c5135b0",
+  "dur": 3.499
+ },
+ "tow_1": {
+  "hash": "0e557cc26e157f686977383ae59d8a6d4c145340",
+  "dur": 3.453
+ },
+ "tow_2": {
+  "hash": "e8b3f6491dea1e22e49de9b5396b05b114226376",
+  "dur": 2.686
+ },
+ "st_broke_free_1": {
+  "hash": "a407019aa4f71881129e9ac3e94ddc6f8cbbede3",
+  "dur": 4.949
+ },
+ "st_broke_free_2": {
+  "hash": "cce5a9755cb23a2aa2d15115ec391440af6a1c1a",
+  "dur": 3.463
+ },
+ "st_talk_win_free_1": {
+  "hash": "0ec7887c89b5e1fa5fcd98f19f7b4bccc6c87fae",
+  "dur": 4.869
+ },
+ "st_talk_win_free_2": {
+  "hash": "7fa95d72e87c37df5f8cb3399c60a2bfa35f3df5",
+  "dur": 3.278
+ },
+ "st_talk_fail_free_1": {
+  "hash": "cb13ffb3e60e3db88164ef176392d519b1621382",
+  "dur": 4.16
+ },
+ "st_talk_fail_free_2": {
+  "hash": "271f31f7d277ca02a82329a3af172498f661f91e",
+  "dur": 3.405
+ },
+ "st_jobs_closed_free_1": {
+  "hash": "ec52f80af7348ba9d9ae1279ac2fedaaf3feff61",
+  "dur": 4.663
+ },
+ "st_jobs_closed_free_2": {
+  "hash": "b392e55f6df7abb2210681d88ae85a21e6204896",
+  "dur": 4.105
+ },
+ "st_jobs_empty_free_1": {
+  "hash": "5682a75ee5daf7482a696240380d99ae761ec797",
+  "dur": 3.661
+ },
+ "st_abandon_free_1": {
+  "hash": "1a2255bdd538088169ff4b4b5c49efc284dff320",
+  "dur": 3.617
+ },
+ "st_abandon_free_2": {
+  "hash": "a8760f87448697d464da123e9e35a2d2244003af",
+  "dur": 3.245
+ },
+ "st_office_free_1": {
+  "hash": "60804d0a33b44bbeb5cdf35b439020de3f7cb355",
+  "dur": 3.569
+ },
+ "st_office_free_2": {
+  "hash": "fa16a9621b161dfe071ba566b82d93c212b30a06",
+  "dur": 3.093
+ },
+ "st_sold_free_1": {
+  "hash": "1faab596cd052588966995177a908e80c877d22d",
+  "dur": 3.743
+ },
+ "st_trade_done_free_1": {
+  "hash": "39e773729fc469ce99dd4542ddb3cce16bdc6dfb",
+  "dur": 2.21
+ },
+ "st_trade_none_free_1": {
+  "hash": "c0130f15965444787a278367d7d5602c7a42b8fe",
+  "dur": 2.686
+ },
+ "st_broke_marshals_1": {
+  "hash": "221b3e0886ebda5a3cae683f585fbc98182a23e2",
+  "dur": 2.292
+ },
+ "st_broke_marshals_2": {
+  "hash": "6acae45307027679d0fc61fa0eaebf9166084ee2",
+  "dur": 1.768
+ },
+ "st_talk_win_marshals_1": {
+  "hash": "49a59b1413b67a62929ff2cccb5c2020aa8c2fa9",
+  "dur": 3.055
+ },
+ "st_talk_win_marshals_2": {
+  "hash": "2009300c18f04121f1916f14610530829cade7ee",
+  "dur": 2.221
+ },
+ "st_talk_fail_marshals_1": {
+  "hash": "3ad8280656fb81be93bcdba9b3dcab4976fd7c16",
+  "dur": 2.652
+ },
+ "st_talk_fail_marshals_2": {
+  "hash": "4f18932b2a9d458ba62598047cec17512a1d4101",
+  "dur": 1.7
+ },
+ "st_jobs_closed_marshals_1": {
+  "hash": "1818170d34c353c1357aea5e287c55ed19a4932c",
+  "dur": 2.454
+ },
+ "st_jobs_closed_marshals_2": {
+  "hash": "639124b74de3f60f3ae82063ce39e286f8eb9955",
+  "dur": 2.036
+ },
+ "st_jobs_empty_marshals_1": {
+  "hash": "4bd4e29ee687c1aa9ad53b0131c09db2a749c466",
+  "dur": 2.406
+ },
+ "st_abandon_marshals_1": {
+  "hash": "b7604f1178eef04a8c4861db39ef83d481e32e38",
+  "dur": 2.036
+ },
+ "st_abandon_marshals_2": {
+  "hash": "c09b2d1fe6aa5ef2655c04f81674cf5f5f8b2d39",
+  "dur": 2.884
+ },
+ "st_office_marshals_1": {
+  "hash": "64d0c8c7b0cf095153507b5b91c7a639b1b2175c",
+  "dur": 2.197
+ },
+ "st_office_marshals_2": {
+  "hash": "29c8880a45156be62b05e9b9f5fe063fefa53b30",
+  "dur": 1.862
+ },
+ "st_sold_marshals_1": {
+  "hash": "6a3bb3383995d8652fcd92db3179e07386fddbe2",
+  "dur": 2.093
+ },
+ "st_trade_done_marshals_1": {
+  "hash": "b97600ec95d2df35b05dd08ff33e939a7f60c5c5",
+  "dur": 1.745
+ },
+ "st_trade_none_marshals_1": {
+  "hash": "d505178979a13cec88c07d78fe1778ef2ef56074",
+  "dur": 2.152
+ },
+ "st_broke_homestead_1": {
+  "hash": "9aaeccf3093e9ef47744603997bbe482e2906f62",
+  "dur": 4.813
+ },
+ "st_broke_homestead_2": {
+  "hash": "3ea0a496a232790997496d379b2780c3d85f313f",
+  "dur": 3.791
+ },
+ "st_talk_win_homestead_1": {
+  "hash": "e12c08741c100279306592712ae7a527f7fe8abd",
+  "dur": 4.091
+ },
+ "st_talk_win_homestead_2": {
+  "hash": "8b7127dbbd96a868ab07ba542c92a2cc79ea3ea2",
+  "dur": 2.942
+ },
+ "st_talk_fail_homestead_1": {
+  "hash": "e611ead2da8aea90c6750357c0530485709bf25e",
+  "dur": 2.559
+ },
+ "st_talk_fail_homestead_2": {
+  "hash": "fc4d020b9758fdc4ac3457568e5194db6516cff9",
+  "dur": 3.547
+ },
+ "st_jobs_closed_homestead_1": {
+  "hash": "81dcdd0f85f6fc8e2b6eae0f8e428a7920169215",
+  "dur": 4.708
+ },
+ "st_jobs_closed_homestead_2": {
+  "hash": "7558a213166560526f22e0f7974847c034cb3030",
+  "dur": 4.476
+ },
+ "st_jobs_empty_homestead_1": {
+  "hash": "530636ee82653927787b634500c6b4e48fd7207f",
+  "dur": 3.754
+ },
+ "st_abandon_homestead_1": {
+  "hash": "69e7485b268d78c9b514f942932148bf572ae7d0",
+  "dur": 4.373
+ },
+ "st_abandon_homestead_2": {
+  "hash": "dd8a832a675bd653c6dc93dabe99035ab97681b7",
+  "dur": 3.872
+ },
+ "st_office_homestead_1": {
+  "hash": "f9800640f76299b56eb37bfd290270c61609caf7",
+  "dur": 3.534
+ },
+ "st_office_homestead_2": {
+  "hash": "9efcf5e7325741be3953d1842561675f08349f6a",
+  "dur": 2.675
+ },
+ "st_sold_homestead_1": {
+  "hash": "03f86c5a1a1589af59460686c3da4b339b53ae54",
+  "dur": 3.463
+ },
+ "st_trade_done_homestead_1": {
+  "hash": "015b832a6126e71ab8fb02ce1232c9a9c6802178",
+  "dur": 2.721
+ },
+ "st_trade_none_homestead_1": {
+  "hash": "cca2636167b517c94a477a9883f686b6f73bff5b",
+  "dur": 2.733
+ },
+ "st_broke_combine_1": {
+  "hash": "13714a1d536b775b32d8fb8961c191b60bd5c1f6",
+  "dur": 3.662
+ },
+ "st_broke_combine_2": {
+  "hash": "12c9999b6f3b83304761be42436fd2b94083d355",
+  "dur": 2.733
+ },
+ "st_talk_win_combine_1": {
+  "hash": "2e73a5cd7bbc77c346245c20c1ff523a57aa710e",
+  "dur": 3.058
+ },
+ "st_talk_win_combine_2": {
+  "hash": "3076251f6e41e08f7539293ed7f5d256e23389b5",
+  "dur": 3.011
+ },
+ "st_talk_fail_combine_1": {
+  "hash": "2aebed1dcf92abe00fc017f59237258811ba061f",
+  "dur": 3.348
+ },
+ "st_talk_fail_combine_2": {
+  "hash": "143d60a9bbf0fb37fb3c79db72d6dade631f25a1",
+  "dur": 2.257
+ },
+ "st_jobs_closed_combine_1": {
+  "hash": "238a9b5001830dc95e318a64044906d498952a8f",
+  "dur": 2.663
+ },
+ "st_jobs_closed_combine_2": {
+  "hash": "7287c2383102a9278ec5ccbae5a08e4bd6c36fc8",
+  "dur": 2.396
+ },
+ "st_jobs_empty_combine_1": {
+  "hash": "bda14436801b8024950687b714ad41f81e23e936",
+  "dur": 2.268
+ },
+ "st_abandon_combine_1": {
+  "hash": "35000eb9f76e48752a0739e189160ec0dec6aba9",
+  "dur": 3.035
+ },
+ "st_abandon_combine_2": {
+  "hash": "4e6fcd7c7475792a4eee43c47c457c32289ec5ad",
+  "dur": 1.85
+ },
+ "st_office_combine_1": {
+  "hash": "f7c2b6b394df9a63c30aa09adc776ac4bda200fe",
+  "dur": 3.522
+ },
+ "st_office_combine_2": {
+  "hash": "6a633dfc6cbe34a968fb3f1d6a7538dfd6befdc1",
+  "dur": 2.176
+ },
+ "st_sold_combine_1": {
+  "hash": "f162aaf8e2a912fc295a1bba94e2e707bfa517c0",
+  "dur": 2.791
+ },
+ "st_trade_done_combine_1": {
+  "hash": "8579fa51e0cd5880030a1b16218242b8de6509c4",
+  "dur": 1.688
+ },
+ "st_trade_none_combine_1": {
+  "hash": "c4f7a0dc6ff8cbf4cd442625c5e5fa7e5ef4dfdf",
+  "dur": 2.094
+ },
+ "st_broke_devils_1": {
+  "hash": "3f3f8088a9c48a4639b7f018a78c36f16efab98d",
+  "dur": 2.756
+ },
+ "st_broke_devils_2": {
+  "hash": "21c1bf1c4732f73bd23493b409f1c65313d434d6",
+  "dur": 3.905
+ },
+ "st_talk_win_devils_1": {
+  "hash": "cbb15b0e8356d73913bd951aed508310ce7eee9b",
+  "dur": 4.08
+ },
+ "st_talk_win_devils_2": {
+  "hash": "21082f6c46ee2c3b8769586fc14f4c60290036d7",
+  "dur": 4.23
+ },
+ "st_talk_fail_devils_1": {
+  "hash": "f8be33770d9f4096422d5a450d4248c706b7a82f",
+  "dur": 2.977
+ },
+ "st_talk_fail_devils_2": {
+  "hash": "2322824bc2873de34a82458f9df3055aa693c80a",
+  "dur": 3.337
+ },
+ "st_jobs_closed_devils_1": {
+  "hash": "c841e6b5c902e66e4f9234e63a7e282c1c125d5e",
+  "dur": 4.138
+ },
+ "st_jobs_closed_devils_2": {
+  "hash": "ff1974552b269b5f0a6b734d8d4fd62514d94961",
+  "dur": 4.414
+ },
+ "st_jobs_empty_devils_1": {
+  "hash": "2aee1a8413bd36570d43f53d3aa7c2a5a31e424b",
+  "dur": 4.277
+ },
+ "st_abandon_devils_1": {
+  "hash": "0f3fdf44135b4ead36b8a3e8469ed598c6f8d4b0",
+  "dur": 4.229
+ },
+ "st_abandon_devils_2": {
+  "hash": "6245697572fe64f843fee99b735d7bafd3eac88b",
+  "dur": 3.718
+ },
+ "st_office_devils_1": {
+  "hash": "cecd816b002ead66b963bcf387bb73b0a8c761da",
+  "dur": 2.617
+ },
+ "st_office_devils_2": {
+  "hash": "62f833b4dc74a3b69ee9f8a890d6ce5e1798de81",
+  "dur": 2.733
+ },
+ "st_sold_devils_1": {
+  "hash": "8e539f6d6a9d3e877e960dbc8254ad37132fb745",
+  "dur": 3.824
+ },
+ "st_trade_done_devils_1": {
+  "hash": "c1e2d6a8ea6a84b08e764b3e3fbc14be935089d0",
+  "dur": 3.313
+ },
+ "st_trade_none_devils_1": {
+  "hash": "f0da612269d7f93fdbe8c1d447f4e3cc0cae5789",
+  "dur": 2.628
+ },
+ "st_broke_redjacks_1": {
+  "hash": "3b08f66b649a03790c50c5d2eb42bd84926e6140",
+  "dur": 2.396
+ },
+ "st_broke_redjacks_2": {
+  "hash": "ea3230defb5547f72bcde5bcaac335f3dbcd275f",
+  "dur": 3.023
+ },
+ "st_talk_win_redjacks_1": {
+  "hash": "4a96343f3d749baa727a332eb024c9655e27f38f",
+  "dur": 3.94
+ },
+ "st_talk_win_redjacks_2": {
+  "hash": "98c1bd0decfe31092b9efd2f061e691279c54ea8",
+  "dur": 3.487
+ },
+ "st_talk_fail_redjacks_1": {
+  "hash": "e41b077910a07c9afc523004079698be76ff226f",
+  "dur": 2.292
+ },
+ "st_talk_fail_redjacks_2": {
+  "hash": "636d0707709fe7c23fc7f4f37b3cc3719da4f76f",
+  "dur": 2.059
+ },
+ "st_jobs_closed_redjacks_1": {
+  "hash": "c331c73987c5e407a0caa73c1917735cf47398b8",
+  "dur": 3.174
+ },
+ "st_jobs_closed_redjacks_2": {
+  "hash": "602e19ac6f0adb72ba2b46ada4c3a024e56df792",
+  "dur": 4.923
+ },
+ "st_jobs_empty_redjacks_1": {
+  "hash": "7742691cd7e87c2a556c7b036b5ad258fb7bbf40",
+  "dur": 3.278
+ },
+ "st_abandon_redjacks_1": {
+  "hash": "9e04a703aae1abb6098c41637d8ecad6913ca6c3",
+  "dur": 2.454
+ },
+ "st_abandon_redjacks_2": {
+  "hash": "7097915be6e91acf698728db48e68b3023450682",
+  "dur": 1.955
+ },
+ "st_office_redjacks_1": {
+  "hash": "4567da5ce47d8b6f1ddde1c244e4db7cb0908c2f",
+  "dur": 3.836
+ },
+ "st_office_redjacks_2": {
+  "hash": "5713d3e8a75e924bd6533811295f2e175ec54d21",
+  "dur": 3.186
+ },
+ "st_sold_redjacks_1": {
+  "hash": "b341fdfb41268083614ce03b5bf93d917242fdf2",
+  "dur": 3.081
+ },
+ "st_trade_done_redjacks_1": {
+  "hash": "1d913967e601acab55cf0df68156b09691db8ebe",
+  "dur": 2.267
+ },
+ "st_trade_none_redjacks_1": {
+  "hash": "70eee7d4c4b7b6f96a8d3e21b897522508bf795e",
+  "dur": 1.653
+ },
+ "pirate_leaving_1": {
+  "hash": "460e3c98df941d30d11eab8609663087761b9ca5",
+  "dur": 2.117
+ },
+ "pirate_leaving_2": {
+  "hash": "1fa8508df172887c9c53a91845f17c47b50e0742",
+  "dur": 1.549
+ },
+ "pirate_leaving_3": {
+  "hash": "dabe99d1bcf829b36def0632b400adc7e983bb94",
+  "dur": 1.99
+ },
+ "pirate_leaving_4": {
+  "hash": "212218b602006d30006fd8a767a7baaa140e3aed",
+  "dur": 1.816
+ },
+ "pirate_broke_1": {
+  "hash": "7cee6db681a607bd50c9b58c1b77a356e8acc4ca",
+  "dur": 1.616
+ },
+ "pirate_broke_2": {
+  "hash": "6a1caedf6240401e22c32b37920c51c670cd8fd7",
+  "dur": 1.756
+ },
+ "pirate_broke_3": {
+  "hash": "7a23465a3e561658f0b0649d8caf5bcb5309d65c",
+  "dur": 2.417
+ },
+ "pirate_broke_4": {
+  "hash": "bc216657ddcb957d3f56b81ad8f8f5c3a1d484b4",
+  "dur": 3.356
+ },
+ "pirate_laugh_1": {
+  "hash": "0e52fd60943258ab198c624ffdf5a977010363a4",
+  "dur": 2.361
+ },
+ "pirate_laugh_2": {
+  "hash": "e539922422eadd333345db52748427edc35c3b44",
+  "dur": 2.059
+ },
+ "pirate_laugh_3": {
+  "hash": "e43414da2533af666542c28223fe97c19f78bcb2",
+  "dur": 1.491
+ },
+ "bounty_refuse_1": {
+  "hash": "2131a1f9b6fa6968bbae5ccdb6f03f01466cc620",
+  "dur": 1.119
+ },
+ "bounty_refuse_2": {
+  "hash": "e3732befac9461c3e7222a9daa9008685e01dc83",
+  "dur": 1.63
+ },
+ "bounty_refuse_3": {
+  "hash": "d7c97f2fafb7aca83d4c638602cbd2c9443b505c",
+  "dur": 1.56
+ },
+ "surrendered_hold_1": {
+  "hash": "034b608d1ca14944d7f52928829233341b93ba89",
+  "dur": 1.792
+ },
+ "surrendered_hold_2": {
+  "hash": "83da4c93062e86e258970a8364b5210154af11ab",
+  "dur": 2.21
+ },
+ "marshal_broke_1": {
+  "hash": "abba7bd6366b35edb693e15342d67e8c16e5d967",
+  "dur": 2.919
+ },
+ "marshal_broke_2": {
+  "hash": "d6b575c91a4ae3b5c1541b9d01784dbe7bddbe70",
+  "dur": 2.698
+ },
+ "marshal_doubt_1": {
+  "hash": "5ca0ad88e173c49ae519b2eaf634add5f36127ae",
+  "dur": 2.965
+ },
+ "marshal_doubt_2": {
+  "hash": "0984dcf377225e71d8debd19c8ecca26ea6d9301",
+  "dur": 3.313
+ },
+ "wreck_scan_1": {
+  "hash": "4c9bdad7d7717b99c054a48bb9694b32b7d6630c",
+  "dur": 4.103
+ },
+ "wreck_scan_2": {
+  "hash": "e6c439442f02b63574d68cf204801cde90fb968f",
+  "dur": 3.255
+ },
+ "wreck_far_1": {
+  "hash": "97e495d38a0e61f1125357d4fb6a3f04797cfb74",
+  "dur": 4.207
+ },
+ "wreck_far_2": {
+  "hash": "7fdaa94cb8eb1bcb44797e60ea447ad9496199f2",
+  "dur": 3.174
+ },
+ "wreck_empty_1": {
+  "hash": "ffdf4088ca9f8ca6c8cda901b1b92504e39bda74",
+  "dur": 3.779
+ },
+ "wreck_empty_2": {
+  "hash": "b56f58d798c8b0121d7991d626f64e42574c1981",
+  "dur": 2.768
+ },
+ "redjack_confess_1": {
+  "hash": "1d57d9962610311f86f9db98168ecd6b9ab9659d",
+  "dur": 4.091
+ },
+ "redjack_confess_2": {
+  "hash": "0f7302d7eae84188f2cde37a54f72858d126f0ad",
+  "dur": 4.532
+ },
+ "redjack_confess_3": {
+  "hash": "294dfca7bad5bccfe2bef2c4110b5cc87140e650",
+  "dur": 3.348
+ },
+ "redjack_deny_1": {
+  "hash": "d3ec982d638139c8687a2c485ca7d22e0679cfa9",
+  "dur": 2.652
+ },
+ "redjack_deny_2": {
+  "hash": "43823b1c9817c25ff7ed176caa948516c7630015",
+  "dur": 1.978
+ },
+ "redjack_deny_3": {
+  "hash": "7e1a0a6c466a881c8e4d35c7216cb88b8da16ec4",
+  "dur": 2.292
+ },
+ "wagon_status_1": {
+  "hash": "1e87ff919c466df01c83fd8981d6a8de11d0adbe",
+  "dur": 2.303
+ },
+ "wagon_status_2": {
+  "hash": "3c5860f5f9b1caaebfc4b09f5a7f820c31efc6e2",
+  "dur": 2.245
+ },
+ "wagon_status_3": {
+  "hash": "9bd801109ad67e1fea853e81a8a195b402b59dd5",
+  "dur": 2.152
+ },
+ "clerk_bribe_ok": {
+  "hash": "d542d8aa6c036937ea226a38cc4564955b74c6fe",
+  "dur": 2.814
+ },
+ "clerk_bribe_fail": {
+  "hash": "69f4a490c2845a89b3527d978bf711e1e6a4ffb9",
+  "dur": 2.652
+ },
+ "audit_ok": {
+  "hash": "7c39e2f7f8cb34dd176cd9142528234263277ba9",
+  "dur": 3.418
+ },
+ "audit_fail": {
+  "hash": "44bf8ff9e1ab1b3e5dc3920ccb2f2008c87f833e",
+  "dur": 3.128
+ },
+ "paymaster_hail": {
+  "hash": "88b9d89b99c6e2e9f0d8ad6636b775d60a2399c3",
+  "dur": 3.882
+ },
+ "paymaster_yield": {
+  "hash": "eb2cd62b1ce76713cf2e94f082df1451a3ba7697",
+  "dur": 2.303
+ },
+ "paymaster_refuse": {
+  "hash": "a200b1378dcf693227ccceabe75fe6b81bf1af5a",
+  "dur": 1.572
+ },
+ "kane_backoff": {
+  "hash": "63301c79a71c7a33f19d9a8d4e5a92529cef99f2",
+  "dur": 1.955
+ },
+ "kane_never": {
+  "hash": "565b47ac844d6c850b5c142dc709ce7feae66773",
+  "dur": 0.597
+ },
+ "kane_exposed": {
+  "hash": "f6a0fc31d396e216c31bd200685571001e03624e",
+  "dur": 2.083
+ },
+ "kane_forgeries": {
+  "hash": "65b9fff64d846f39a15b5cda402f914eb4ed7695",
+  "dur": 1.223
+ },
+ "kane_gladly": {
+  "hash": "ec1c53fba4e6f8a4a7198ffad84422899661d517",
+  "dur": 0.724
+ },
+ "mallory_square": {
+  "hash": "5348466c660555148fd9a06076328edb9b19b874",
+  "dur": 2.743
+ },
+ "mallory_broke": {
+  "hash": "90bfb98bcef23e0883006737c64d4742f4fc16fd",
+  "dur": 1.514
+ },
+ "mallory_paper": {
+  "hash": "f8a81fe4d5b6f1263a8ca6ca96f7e923054f29dc",
+  "dur": 3.429
+ },
+ "mallory_dare": {
+  "hash": "8873a6423308102d6e84f2bb4082e056be243c99",
+  "dur": 2.036
+ },
+ "mallory_join": {
+  "hash": "8dc2406d97c9fa5f1d44770e7cbaa33406bd024a",
+  "dur": 3.718
+ },
+ "mallory_scoff": {
+  "hash": "46dccb8de97e706d7ca5e7da9b8c4c7285aacd81",
+  "dur": 2.559
+ },
+ "halvorsen_exposed": {
+  "hash": "cf4e1777923cca04d24be12a19d4beeb82589088",
+  "dur": 2.547
+ },
+ "story_decline_calloway": {
+  "hash": "93c7ff4e4b7ea576ebfe8c536afcb03569524ba2",
+  "dur": 3.361
+ },
+ "story_decline_reyes": {
+  "hash": "815506a830624df032fde0c9c7864e3398241688",
+  "dur": 4.174
+ },
+ "story_decline_okafor": {
+  "hash": "ab4e13c68e4e01c31c419dd5eb3f96862b733db8",
+  "dur": 3.673
+ },
+ "story_accept_reyes": {
+  "hash": "fd871bfadedc428456e9bb81d1a841128ff530b8",
+  "dur": 3.801
+ },
+ "story_accept_okafor": {
+  "hash": "677878b0e8274b25adca80ac569522b4c9eb7f55",
+  "dur": 4.756
+ },
+ "ally_join_marshals": {
+  "hash": "8156cb161957fa851e8283e99e6ceb91d624cdaf",
+  "dur": 4.439
+ },
+ "ally_ask_marshals": {
+  "hash": "6369c54ff976240c689feb80c45831241986671a",
+  "dur": 6.074
+ },
+ "ally_paid_marshals": {
+  "hash": "e326c28320c67532df85d61b0576cd968917ff85",
+  "dur": 4.31
+ },
+ "ally_appeal_ok_marshals": {
+  "hash": "ee6dc5cf1ff2ee1978c931f0c3921e4cc5c10c4c",
+  "dur": 3.764
+ },
+ "ally_appeal_fail_marshals": {
+  "hash": "e085bae6091ab3aa4c73d11e0b6a0fb911648e2e",
+  "dur": 2.71
+ },
+ "ally_broke_marshals": {
+  "hash": "38e27d0254b6b7eee073737662012e1244a03248",
+  "dur": 2.048
+ },
+ "ally_join_free": {
+  "hash": "f0eca48ee42a142c6ab71109b81aa025b550aacd",
+  "dur": 2.512
+ },
+ "ally_ask_free": {
+  "hash": "575e58a90303984527fb0003e6eb05e57c597101",
+  "dur": 3.151
+ },
+ "ally_paid_free": {
+  "hash": "78b4fe7cdeeb7e950ac1c83b0a072a276226a371",
+  "dur": 2.025
+ },
+ "ally_appeal_ok_free": {
+  "hash": "2417d9ec0e148a64011d3c011181649074e3b2e5",
+  "dur": 2.475
+ },
+ "ally_appeal_fail_free": {
+  "hash": "1af288fb929e6905cf7010e152ca1e998c4e2883",
+  "dur": 1.967
+ },
+ "ally_broke_free": {
+  "hash": "64afce8b8afc61c703c05f1489f10f1cf721f449",
+  "dur": 1.154
+ },
+ "ally_join_devils": {
+  "hash": "2cb5d69a4a5efd7af0a547c597d66fd3174a412f",
+  "dur": 3.114
+ },
+ "ally_ask_devils": {
+  "hash": "3a240d10ab012d2a066ecfe0c82b761e058ee776",
+  "dur": 2.234
+ },
+ "ally_paid_devils": {
+  "hash": "a73b79983b36355f595bd1e886b3410db34d9e80",
+  "dur": 2.152
+ },
+ "ally_appeal_ok_devils": {
+  "hash": "5355443e0894e48ac66aae4c1af9c4869e175c96",
+  "dur": 2.408
+ },
+ "ally_appeal_fail_devils": {
+  "hash": "93f526e5492ed7ff2d1c6955c11f04eab1d72c5d",
+  "dur": 1.967
+ },
+ "ally_broke_devils": {
+  "hash": "a1430a91f22781742889e8fc06258c1eb44486e5",
+  "dur": 1.63
+ },
+ "rumour_1": {
+  "hash": "9d9e63321bf2dea8bfd81136ae13309aa99b15b6",
+  "dur": 4.045
+ },
+ "rumour_2": {
+  "hash": "db87234545abcf94c0c56b0f02d902e8f8d8aeed",
+  "dur": 3.939
+ },
+ "rumour_3": {
+  "hash": "e2e6b16c3cc8313e2e4c8011460333d92959f4c2",
+  "dur": 5.148
+ },
+ "rumour_4": {
+  "hash": "d0741afdeaa4ebd878ebf213d038c25e575824c0",
+  "dur": 5.148
+ },
+ "rumour_5": {
+  "hash": "c6641817f551891f7ec9ec665dfe092dacd62c50",
+  "dur": 4.799
+ },
+ "rumour_6": {
+  "hash": "c999c94a035cd0dba27e40880590690de6914de6",
+  "dur": 4.149
+ },
+ "rumour_7": {
+  "hash": "76127763fde2b1ee783f66ef6aa81a1c002f40c7",
+  "dur": 5.136
+ },
+ "rumour_8": {
+  "hash": "169f1309777c971add84453218b7102a9e5ee562",
+  "dur": 3.313
+ },
+ "rumour_9": {
+  "hash": "51ba642ad998e39a03abe0c1d89348253f4b5a43",
+  "dur": 4.149
+ },
+ "rumour_10": {
+  "hash": "d3220e4bef5cbc5bde73c7d637320e4ecd782c59",
+  "dur": 4.138
+ },
+ "rumour_11": {
+  "hash": "3617a8b0b71e903f65c23dc6d0c6cacae9b3a717",
+  "dur": 4.381
+ },
+ "rumour_12": {
+  "hash": "6e8d2bdfbde757cc3ba378cbbdb6a75592e2c375",
+  "dur": 5.206
+ },
+ "rumour_13": {
+  "hash": "0bc7372232e676c8e9f331ccab312f7df1f8770d",
+  "dur": 3.627
+ },
+ "rumour_14": {
+  "hash": "4ee3744fee132a7557a2724686e79c9baf77b09c",
+  "dur": 4.312
+ },
+ "rumour_15": {
+  "hash": "ffdbb99afa9f87f12bde41ca74af9d383ca0a06d",
+  "dur": 3.592
+ },
+ "rumour_mesa_run": {
+  "hash": "0bb4cf8601615ccbdf361bf9d93e7dbb1fb14acc",
+  "dur": 5.415
+ },
+ "rumour_claim_jumpers": {
+  "hash": "14bf1810bad45557d967dacbb2b187e815e2834d",
+  "dur": 5.206
+ },
+ "rumour_ledger": {
+  "hash": "41860ddeb15fe94477e1cd2b942cbe92795b11d6",
+  "dur": 4.672
+ },
+ "rumour_sanctuary": {
+  "hash": "8c4f3e9e097680d723d1248e2e6e94a01527902d",
+  "dur": 5.066
+ },
+ "welcome_new": {
+  "hash": "839d6595eb0d2185bdedbcc34c9941caf7582692",
+  "dur": 19.985
+ },
+ "welcome_back": {
+  "hash": "1cd5117a45cf5b7a9113c9fe9efcf3f819515e23",
+  "dur": 8.201
+ },
+ "ceasefire_hail_1": {
+  "hash": "94bf022e255de3a2abe7863ee09ddd695b884fe7",
+  "dur": 4.811
+ },
+ "ceasefire_hail_2": {
+  "hash": "5c39d44a3cfe4fa7690d8f11eb1e1c0d8df36958",
+  "dur": 4.474
+ },
+ "ceasefire_hail_3": {
+  "hash": "56d874f45f07603d216a57840e417ec800754cd0",
+  "dur": 4.532
+ },
+ "ceasefire_hail_4": {
+  "hash": "100cb43a9c7acb6caf879291b44ab33262949ad0",
+  "dur": 5.368
+ },
+ "ceasefire_beg_1": {
+  "hash": "22de3bdb512e990342f9fe994d70340e664b8af9",
+  "dur": 3.151
+ },
+ "ceasefire_beg_2": {
+  "hash": "c72f90abe8f4de839d7f6d4376faf707333985b3",
+  "dur": 3.168
+ },
+ "ceasefire_beg_3": {
+  "hash": "6c6e132035ef5c8e6be0f4fc425f7a5a80612ad9",
+  "dur": 3.927
+ },
+ "ceasefire_beg_4": {
+  "hash": "e85514a53bba19c07fbd026fd97ecc0b014886f3",
+  "dur": 6.808
+ },
+ "ceasefire_broken_1": {
+  "hash": "bea1b552b0923458c7d69484fc96b7755f941a22",
+  "dur": 2.477
+ },
+ "ceasefire_broken_2": {
+  "hash": "beadb39513d1d32b79dc81c1230f9df1de6fa665",
+  "dur": 2.524
+ },
+ "ceasefire_broken_3": {
+  "hash": "dd08bdd2a7a1921ab64b754c2e7a81c88868720e",
+  "dur": 1.978
+ },
+ "ceasefire_deal_1": {
+  "hash": "6ffb5aaf0fac704f8ce1e2443d12900f42f7e3de",
+  "dur": 2.713
+ },
+ "ceasefire_deal_2": {
+  "hash": "e08d4b8b5c1c30f9a04777cfdc1c0b7209235ce0",
+  "dur": 3.137
+ },
+ "bounty_quiet_offer_1": {
+  "hash": "7cbaa635dc1f310b3cca9617b00ea8ba8bed6a8e",
+  "dur": 2.884
+ },
+ "bounty_quiet_offer_2": {
+  "hash": "7c2f16c8184086238ec2fccfb2f5524f1d238fd1",
+  "dur": 4.637
+ },
+ "prisoner_follow_1": {
+  "hash": "c104d4b8f05758e140070ae3e79c18a553f99f89",
+  "dur": 3.509
+ },
+ "prisoner_follow_2": {
+  "hash": "1c59e85037c1fcdbcb7415344385cee073cb86e5",
+  "dur": 3.479
+ },
+ "prisoner_follow_3": {
+  "hash": "60fb02df26bc1a2b09bf40074ec825b19cd5c1b1",
+  "dur": 2.882
+ },
+ "prisoner_status_1": {
+  "hash": "0ab964f1c572a3d6df2dbaee05c598ca8719e8c3",
+  "dur": 2.256
+ },
+ "prisoner_status_2": {
+  "hash": "49fc2a6da4069e00af38709dce508abe267a045f",
+  "dur": 3.559
+ },
+ "prisoner_lagging_1": {
+  "hash": "7907b69884788b5bc7659ee7f88d6b8197dca676",
+  "dur": 4.416
+ },
+ "prisoner_bolt_1": {
+  "hash": "265ad773392d203acd03253a5ca58c1cfb45c081",
+  "dur": 2.756
+ },
+ "prisoner_bolt_2": {
+  "hash": "dd72c6b08f1ed4fde7a04ae08bbd33bab584c523",
+  "dur": 2.199
+ },
+ "prisoner_delivered_1": {
+  "hash": "0d520ed37298a3847c4c90ec0a1bdade30a2815e",
+  "dur": 4.416
+ },
+ "prisoner_delivered_2": {
+  "hash": "ff99a66bdb5e3640d29231b1aa148dfa2cba6cf1",
+  "dur": 3.592
+ },
+ "hunter_turnin_1": {
+  "hash": "01d1c55a596a7e3fbdbc659830568a48488be36b",
+  "dur": 4.753
+ },
+ "hunter_turnin_2": {
+  "hash": "8317dbb40d1067822a2c766b76c6416944348e2f",
+  "dur": 4.114
+ },
+ "hunter_confiscate_1": {
+  "hash": "b2409a0cced8db4e0e3e9756c0b394f10867c471",
+  "dur": 4.335
+ },
+ "hunter_confiscate_2": {
+  "hash": "b884d2c3e444e01a5c35ca6b67c24746d0078dc6",
+  "dur": 6.732
+ },
+ "hunter_dead_only_1": {
+  "hash": "bca302d1ffe9cfeab2957b1283adad074f4f4005",
+  "dur": 4.932
+ },
+ "hunter_dead_only_2": {
+  "hash": "b138a1c109c28553b5dd54f65e009e17eb42b5d7",
+  "dur": 7.687
+ },
+ "st_defence_1": {
+  "hash": "651e323fddc3988f31e9f723ca727e346ea4ee58",
+  "dur": 4.81
+ },
+ "st_defence_2": {
+  "hash": "89b193a23fe8d2167092d7864c5a047de226a8c7",
+  "dur": 4.242
+ },
+ "st_defence_3": {
+  "hash": "a737df32d7961d9d17559934f4dd1ea22acbb7f9",
+  "dur": 2.929
+ },
+ "st_defence_full_1": {
+  "hash": "f2bfa7b37ac5ee4a54acf70730ab67adfa3cc304",
+  "dur": 3.859
+ },
+ "pirate_toll_1_rj": {
+  "hash": "959ed407b1a398bdd3987c4f7c60b1e51f7b3b4f",
+  "dur": 4.509
+ },
+ "pirate_toll_2_rj": {
+  "hash": "cd8b46bd6792447a29da48a3164a8a0eba992feb",
+  "dur": 3.917
+ },
+ "pirate_toll_3_rj": {
+  "hash": "d55360f9251ca06276b418b7b3813e4f362de232",
+  "dur": 3.801
+ },
+ "pirate_toll_4_rj": {
+  "hash": "96ce0f75e9b8faeae57b6383015572792dba111f",
+  "dur": 4.834
+ },
+ "pirate_toll_5_rj": {
+  "hash": "ee10e5ef50c13e39645ae503b15a897d4f110195",
+  "dur": 3.813
+ },
+ "pirate_toll_6_rj": {
+  "hash": "11ee79afcfd7d92035dcbda43ca8d793a965bfb8",
+  "dur": 3.035
+ },
+ "pirate_claim_1_rj": {
+  "hash": "de656dcf0eca479ddaccef392e2f3bf447c0b606",
+  "dur": 3.545
+ },
+ "pirate_claim_2_rj": {
+  "hash": "17b7fe70d4973e24a42aeb8bffec6f7c3e8b222d",
+  "dur": 3.789
+ },
+ "pirate_claim_3_rj": {
+  "hash": "b82abf5a19d5e35660baf96d61427d27347b64bb",
+  "dur": 3.696
+ },
+ "pirate_claim_4_rj": {
+  "hash": "a5dad585e55adb1a65bba72c52ad8a504e88d4fc",
+  "dur": 2.431
+ },
+ "pirate_paid_1_rj": {
+  "hash": "2882f867c66c2c38b0737cd91bc1b92f0706056b",
+  "dur": 1.769
+ },
+ "pirate_paid_2_rj": {
+  "hash": "61b8b2528867434cfb53d611888aa9a87851dd4e",
+  "dur": 3.836
+ },
+ "pirate_paid_3_rj": {
+  "hash": "755346a56bdfa8462c994b4729e046a9082bf168",
+  "dur": 2.524
+ },
+ "pirate_threatened_1_rj": {
+  "hash": "6e9628126f09d7b5f6a80a256c84f338f29fdda8",
+  "dur": 2.71
+ },
+ "pirate_threatened_2_rj": {
+  "hash": "2691a1deab38e3a2dc0e0d70866cc95dae328f7d",
+  "dur": 1.885
+ },
+ "pirate_threatened_3_rj": {
+  "hash": "ecd0318f00e6c77bfa5538482d086f6765237c65",
+  "dur": 2.791
+ },
+ "pirate_bluffed_1_rj": {
+  "hash": "8db09fc57c79465d7f95d558f34a782185f3b4a0",
+  "dur": 2.117
+ },
+ "pirate_bluffed_2_rj": {
+  "hash": "c18d0d4bfa94154191266dfda8e98058bc8204be",
+  "dur": 2.338
+ },
+ "pirate_fight_1_rj": {
+  "hash": "8d4f079af58b52c215ec39db869d35e91ee97708",
+  "dur": 1.316
+ },
+ "pirate_fight_2_rj": {
+  "hash": "2001521fd50b0197a4ef3ea5cb6cdffeab6449ba",
+  "dur": 1.189
+ },
+ "pirate_fight_3_rj": {
+  "hash": "c4fb1cb1e38f1ca3ffd7558cb3d0b9cc7077f1d3",
+  "dur": 1.792
+ },
+ "pirate_fight_4_rj": {
+  "hash": "fe19ef2f2fbee77a647668db9d82cf72cf800d57",
+  "dur": 1.908
+ },
+ "pirate_surrender_1_rj": {
+  "hash": "cf49dbebfdf72dc56176e0d81596ac79cb5cdc9a",
+  "dur": 2.071
+ },
+ "pirate_surrender_2_rj": {
+  "hash": "8d4dd05c5cd6d06795246ca987097509d667a4f6",
+  "dur": 2.524
+ },
+ "pirate_surrender_3_rj": {
+  "hash": "83c161741baea05726aa570746b0d49b8dc3a8e3",
+  "dur": 2.396
+ },
+ "pirate_surrender_4_rj": {
+  "hash": "b79ce9e1567575c9ffe2a5c3fdbbfebdf445035a",
+  "dur": 2.071
+ },
+ "pirate_fleeing_1_rj": {
+  "hash": "761174a9fa6ad86a3209c7357bd334f4bc3cf83f",
+  "dur": 2.222
+ },
+ "pirate_fleeing_2_rj": {
+  "hash": "ea077471fda7c3521d26aacf9bab4d63f6f6fec7",
+  "dur": 2.419
+ },
+ "pirate_busy_1_rj": {
+  "hash": "201061ebb60ffd96528f6c00fd049ac32eb51370",
+  "dur": 3.023
+ },
+ "pirate_busy_2_rj": {
+  "hash": "9d5e1ebbc6eaa34cb6643fc91975090aa5acf2b2",
+  "dur": 2.315
+ },
+ "released_1_rj": {
+  "hash": "a6d799f08ae0f3ee409fb5d68b17bbe85e4c16c9",
+  "dur": 2.767
+ },
+ "released_2_rj": {
+  "hash": "f3b96fd75bc0feda3b8e24931a32ff5c78b5b4a9",
+  "dur": 1.781
+ },
+ "pirate_toll_7_rj": {
+  "hash": "c45f9a57e55d6bae5bed5c57988deb22caf815aa",
+  "dur": 3.093
+ },
+ "pirate_toll_8_rj": {
+  "hash": "9e0271d7d8db21ac2b61d8741f07e2fa91abe748",
+  "dur": 3.406
+ },
+ "pirate_toll_9_rj": {
+  "hash": "3efb0e242efdc0f451b606d896ee6b92d51db84b",
+  "dur": 3.406
+ },
+ "pirate_toll_10_rj": {
+  "hash": "01b474afdcc51815f8d7a547e3b3303f896d6687",
+  "dur": 3.754
+ },
+ "pirate_toll_11_rj": {
+  "hash": "73993ea900720831b1c9732c22d94f1e76716239",
+  "dur": 2.872
+ },
+ "pirate_toll_12_rj": {
+  "hash": "92362aafc163f910a8001d940acd4f0118e39fa2",
+  "dur": 3.093
+ },
+ "pirate_claim_5_rj": {
+  "hash": "504955720d90da82b6759853978cc6d4f13af0aa",
+  "dur": 3.29
+ },
+ "pirate_claim_6_rj": {
+  "hash": "c245168ef17ef0615f971ac59a16f0a2f0f9c5f0",
+  "dur": 3.615
+ },
+ "pirate_claim_7_rj": {
+  "hash": "63defebc10028fb48d0f4ce815c9d085a4a3b1af",
+  "dur": 2.872
+ },
+ "pirate_claim_8_rj": {
+  "hash": "89593d6796a5240a7eaf2b548f5d85c42aeff8fa",
+  "dur": 3.917
+ },
+ "pirate_paid_4_rj": {
+  "hash": "e9dec9541f5193c4aa8f2b892823a25505ee8a57",
+  "dur": 3.638
+ },
+ "pirate_paid_5_rj": {
+  "hash": "a3b7a09fc8bb037e92ef483a47d5574ff1a888c8",
+  "dur": 2.675
+ },
+ "pirate_paid_6_rj": {
+  "hash": "aec7ea2112d2f35abe1f8102848de1c1a3c00bd8",
+  "dur": 2.164
+ },
+ "pirate_paid_7_rj": {
+  "hash": "9abce5191229517bbda701861c7bf46e83e9f7d3",
+  "dur": 3.278
+ },
+ "pirate_threatened_4_rj": {
+  "hash": "e8818a95ffbe7df8320a8c2978417c7852206e0c",
+  "dur": 1.978
+ },
+ "pirate_threatened_5_rj": {
+  "hash": "9680c7df1ba23b6c972a82d66090b856f53cd10d",
+  "dur": 2.86
+ },
+ "pirate_threatened_6_rj": {
+  "hash": "d7b4d19c1660593fe5306f6911447b4d7af22df9",
+  "dur": 1.874
+ },
+ "pirate_bluffed_3_rj": {
+  "hash": "250c0dec00219bc559c8c24c2e9dd0948089b61b",
+  "dur": 2.826
+ },
+ "pirate_bluffed_4_rj": {
+  "hash": "5ca0deaab00590e859413fe4653485ade085418a",
+  "dur": 3.128
+ },
+ "pirate_bluffed_5_rj": {
+  "hash": "6b84a59f6bafac47db7f764876b4907295ab6889",
+  "dur": 1.537
+ },
+ "pirate_fight_5_rj": {
+  "hash": "ecf8774f174800d4a476a05dc10da6c71338a007",
+  "dur": 1.328
+ },
+ "pirate_fight_6_rj": {
+  "hash": "51d07a90a5f5aa592852452add0ced1e82433522",
+  "dur": 1.235
+ },
+ "pirate_fight_7_rj": {
+  "hash": "be89a451b78d80f256e0d70dad574f04e9f4dd57",
+  "dur": 2.373
+ },
+ "pirate_fight_8_rj": {
+  "hash": "4478fda4fb43c99e1ee31d648532e3c0b9db3291",
+  "dur": 1.409
+ },
+ "pirate_surrender_5_rj": {
+  "hash": "3026cb710d7427bbfc5d3ea0de9f1d4b3fd0e556",
+  "dur": 2.953
+ },
+ "pirate_surrender_6_rj": {
+  "hash": "0d66030dceecb34657abd1b8750ba2eac1f3a541",
+  "dur": 2.036
+ },
+ "pirate_surrender_7_rj": {
+  "hash": "b58ea918644d6baba5afdd5ce78c317f30c6fbef",
+  "dur": 2.57
+ },
+ "pirate_surrender_8_rj": {
+  "hash": "c5b5bdc6d389896630607fc83d706da4a4370c67",
+  "dur": 2.535
+ },
+ "pirate_fleeing_3_rj": {
+  "hash": "bbf4b934cbc4f122d4b20dbe488c77f06076704e",
+  "dur": 1.758
+ },
+ "pirate_fleeing_4_rj": {
+  "hash": "b38e2c67fe733d99ca2bd5294ca911083139cdbd",
+  "dur": 2.466
+ },
+ "pirate_busy_3_rj": {
+  "hash": "2879a4e478824d2b1be7d1b9bae0577f7f085190",
+  "dur": 2.106
+ },
+ "pirate_busy_4_rj": {
+  "hash": "94a0135d0b9c69fcfc1ceeddb60bbc8a9f5aa03c",
+  "dur": 2.361
+ },
+ "pirate_busy_5_rj": {
+  "hash": "d9dd2e0de77316940342b2d0e35bbf26de00d2d8",
+  "dur": 2.222
+ },
+ "released_3_rj": {
+  "hash": "082fa33b8475f7f11dda8440c46893913b7b20d3",
+  "dur": 1.897
+ },
+ "released_4_rj": {
+  "hash": "bc5be444faefd8858a6ffbbeb9e00729ff68f6b2",
+  "dur": 2.593
+ },
+ "released_5_rj": {
+  "hash": "804de954af564fcbc98f13637890ad70a0ec3d77",
+  "dur": 2.767
+ },
+ "pirate_haggle_win_1_rj": {
+  "hash": "11e80a5d8b48ab5b3607299782000c842b92a3ad",
+  "dur": 4.46
+ },
+ "pirate_haggle_win_2_rj": {
+  "hash": "608f5a99de8544b05005cf8799a6e10ed84f37b7",
+  "dur": 3.231
+ },
+ "pirate_haggle_win_3_rj": {
+  "hash": "0af02f18dc0e848c8fe5a2e9875a902826fc7b59",
+  "dur": 3.324
+ },
+ "pirate_haggle_lose_1_rj": {
+  "hash": "37a6bd601198833f8ff611a5bdf1f4c7b7c8a312",
+  "dur": 2.93
+ },
+ "pirate_haggle_lose_2_rj": {
+  "hash": "a5410318ef621cb36444d1cb2a79e50aeebb65cf",
+  "dur": 3.337
+ },
+ "pirate_haggle_lose_3_rj": {
+  "hash": "1af297733eb71740b650f221eb2f6c0ca5014041",
+  "dur": 2.675
+ },
+ "pirate_bluff_fail_1_rj": {
+  "hash": "15a0b4ecbeebcb1b8d1a72ae3228df87a15dd69c",
+  "dur": 2.872
+ },
+ "pirate_bluff_fail_2_rj": {
+  "hash": "42e6981cde4508349bc9137283edff8207b8024f",
+  "dur": 2.477
+ },
+ "pirate_bluff_fail_3_rj": {
+  "hash": "27763d6d02c0b0a42ecf3b63636aabab5911c821",
+  "dur": 2.315
+ },
+ "pirate_threat_fail_1_rj": {
+  "hash": "349519f48b2d56f42f35062c343092da8a5cea95",
+  "dur": 2.652
+ },
+ "pirate_threat_fail_2_rj": {
+  "hash": "af208be891243436432d54d6c1232c3bd1ecd751",
+  "dur": 3.035
+ },
+ "pirate_threat_fail_3_rj": {
+  "hash": "f1f2691987f062dce0c40e9d86c274d0478e59c1",
+  "dur": 1.874
+ },
+ "pirate_refuse_surrender_1_rj": {
+  "hash": "31631a302d766e411c1a237f1c360875f50b33fb",
+  "dur": 1.862
+ },
+ "pirate_refuse_surrender_2_rj": {
+  "hash": "86215c76c5a230e2c68aaf441f308fa1560af515",
+  "dur": 1.781
+ },
+ "pirate_refuse_surrender_3_rj": {
+  "hash": "b1bf240619fda8100eea78e3e5fc8d09bb36cdf3",
+  "dur": 1.827
+ },
+ "pirate_refuse_surrender_4_rj": {
+  "hash": "76729ebaa8c532a97b4df413e5c997fd95e09282",
+  "dur": 1.827
+ },
+ "pirate_friends_1_rj": {
+  "hash": "95c9b02a53ef27ffee003422312010a2b86fc89d",
+  "dur": 3.151
+ },
+ "pirate_friends_2_rj": {
+  "hash": "39021fd0e60012c5dcab8abe9096f744bff4f7b5",
+  "dur": 2.582
+ },
+ "pirate_cargo_1_rj": {
+  "hash": "8f3be8ffd188df720b0e10e7c0c4ffff05247bac",
+  "dur": 2.675
+ },
+ "pirate_cargo_2_rj": {
+  "hash": "2fc6bd7312fa5796a04952408392779f145748ca",
+  "dur": 2.93
+ },
+ "bounty_hail_1_rj": {
+  "hash": "130419f7836d328d67420bfc4155b76068a84593",
+  "dur": 5.341
+ },
+ "bounty_hail_2_rj": {
+  "hash": "f63929c44ce0c3cb328ad56200b403c0ae367258",
+  "dur": 4.194
+ },
+ "bounty_hail_3_rj": {
+  "hash": "2c1cd836cab8d96c24dd4c2ea8d53c5ca55d820d",
+  "dur": 3.381
+ },
+ "bounty_hail_4_rj": {
+  "hash": "4892d991b8e7e16efdd3e377aa9714c7c4937238",
+  "dur": 5.03
+ },
+ "bounty_bribed_1_rj": {
+  "hash": "ffa3bfb4a02aad251f8b4c80cde1f42188b920a9",
+  "dur": 2.744
+ },
+ "bounty_bribed_2_rj": {
+  "hash": "b385b83b648cd8c1393b5139fb47e8aee854ba91",
+  "dur": 2.326
+ },
+ "surrendered_plea_1_rj": {
+  "hash": "64340d139feb82e7a7558bbc59ff3f180e38dc3f",
+  "dur": 4.445
+ },
+ "surrendered_plea_2_rj": {
+  "hash": "3fcf641e2780a40d185be2c90f212f13bb3fbfe9",
+  "dur": 3.525
+ },
+ "surrendered_plea_3_rj": {
+  "hash": "7e58448fc6c512da7326e3a756f7bf582e599c1f",
+  "dur": 2.77
+ },
+ "boarded_1_rj": {
+  "hash": "7a1208d64be0633b4ee698bafef71938bb03ef7a",
+  "dur": 3.686
+ },
+ "boarded_2_rj": {
+  "hash": "706e8a2d9682a1989167fd8524e1bd2a8cf26acf",
+  "dur": 3.06
+ },
+ "pirate_leaving_1_rj": {
+  "hash": "aa216cb05ade5b8b6125905f3c21c71d4ad4fdf4",
+  "dur": 2.791
+ },
+ "pirate_leaving_2_rj": {
+  "hash": "b09b46aa753524f236ca63363d6a4cea177cc467",
+  "dur": 1.955
+ },
+ "pirate_leaving_3_rj": {
+  "hash": "74008f002d3b9cbe6f9f0327a1de24da83d5d459",
+  "dur": 2.559
+ },
+ "pirate_leaving_4_rj": {
+  "hash": "333c40253b75c9d487ad1bc5359191c2a8f9471a",
+  "dur": 2.408
+ },
+ "pirate_broke_1_rj": {
+  "hash": "9ab0b7ca659c40d5f995aef58e58be00096137b6",
+  "dur": 2.998
+ },
+ "pirate_broke_2_rj": {
+  "hash": "3f9f0c10fe750c91555be3f69616056ab3e76583",
+  "dur": 3.01
+ },
+ "pirate_broke_3_rj": {
+  "hash": "02c308726246ef2fd411524204661df6ecad6ce2",
+  "dur": 3.555
+ },
+ "pirate_broke_4_rj": {
+  "hash": "65eaf24cb4035119776857f10777e99ca80f53e5",
+  "dur": 5.736
+ },
+ "pirate_laugh_1_rj": {
+  "hash": "3b047ae9f453a4d0cf469cd4b064a547e51e6196",
+  "dur": 3.128
+ },
+ "pirate_laugh_2_rj": {
+  "hash": "14f287fc8c8292b37cc3a199374eb4e03603c874",
+  "dur": 2.814
+ },
+ "pirate_laugh_3_rj": {
+  "hash": "10a1ad1f01999ff03a4b6c189b1c9f2d35c765c4",
+  "dur": 2.234
+ },
+ "bounty_refuse_1_rj": {
+  "hash": "48d64558f20e4bc887ceaa4720c5cdfd211b93e4",
+  "dur": 1.641
+ },
+ "bounty_refuse_2_rj": {
+  "hash": "661c228ea1eb155446353326998c2f647da04fe7",
+  "dur": 2.199
+ },
+ "bounty_refuse_3_rj": {
+  "hash": "79f3f1cb83252e7202b53e6de5e98b19081c5394",
+  "dur": 1.99
+ },
+ "redjack_confess_1_rj": {
+  "hash": "ca7f8242e2ad1eaf93b00895489cd6ea20eac796",
+  "dur": 4.556
+ },
+ "redjack_confess_2_rj": {
+  "hash": "08fcaa21e0a65524bc5443af9b0d290382716867",
+  "dur": 5.136
+ },
+ "redjack_confess_3_rj": {
+  "hash": "d4a941178b54ea4d455d0a23306d5b43c70db5fb",
+  "dur": 3.766
+ },
+ "redjack_deny_1_rj": {
+  "hash": "482ae5496e0cd1d2255a95f52e1ffb62aa4993f3",
+  "dur": 3.278
+ },
+ "redjack_deny_2_rj": {
+  "hash": "a3f6516740433086a9cd2dcb1300de4b366e8422",
+  "dur": 2.895
+ },
+ "redjack_deny_3_rj": {
+  "hash": "6f6b4fd64bfec3010723819f92debc6977faec2d",
+  "dur": 3.093
+ },
+ "ceasefire_hail_1_rj": {
+  "hash": "9ae4ccbd85e4b3e220963e91a117ccb0feab14d3",
+  "dur": 7.458
+ },
+ "ceasefire_hail_2_rj": {
+  "hash": "c9581e73e595e48d88fc8af722e1715c353f0de8",
+  "dur": 6.1
+ },
+ "ceasefire_hail_3_rj": {
+  "hash": "fc4c0daf79441996613e7124f12eabaeadccd216",
+  "dur": 6.251
+ },
+ "ceasefire_beg_1_rj": {
+  "hash": "a865d9f4fe09f94474394f017d60f746df16719f",
+  "dur": 4.66
+ },
+ "ceasefire_beg_2_rj": {
+  "hash": "88e066432066c52fb79548f520467128e1de1dc0",
+  "dur": 4.665
+ },
+ "ceasefire_beg_3_rj": {
+  "hash": "72cad4843aac416d6e71151c59e538d33b3b9644",
+  "dur": 5.297
+ },
+ "ceasefire_broken_1_rj": {
+  "hash": "c9ff7902ed362c81fa536b3f14aef87160ec1a90",
+  "dur": 3.371
+ },
+ "ceasefire_broken_2_rj": {
+  "hash": "290e1c230c43df05af81643ee2ee6868c828a195",
+  "dur": 2.849
+ },
+ "ceasefire_broken_3_rj": {
+  "hash": "40bd41ff8979dbddee290f03ee9b9c0f37bfdeba",
+  "dur": 2.907
+ },
+ "ceasefire_deal_1_rj": {
+  "hash": "824cca6281dcb782e442ebc0517f7d48513286ea",
+  "dur": 4.071
+ },
+ "ceasefire_deal_2_rj": {
+  "hash": "a2497db8ef8309b6dce21cc98435c10ab659d6b9",
+  "dur": 4.194
+ },
+ "bounty_quiet_offer_1_rj": {
+  "hash": "60ddf53e9c67d8c4043a676215a7e35220348a7b",
+  "dur": 4.021
+ },
+ "bounty_quiet_offer_2_rj": {
+  "hash": "b09600bc85d13b850fb099e9952b6e428edffe23",
+  "dur": 6.785
+ },
+ "prisoner_follow_1_rj": {
+  "hash": "34723efa3b672e051df445f9b0f039fe655e255d",
+  "dur": 5.494
+ },
+ "prisoner_follow_2_rj": {
+  "hash": "2c036226a29393a6fed93d6738bcaaccee7328da",
+  "dur": 4.512
+ },
+ "prisoner_follow_3_rj": {
+  "hash": "598083f9153f11746e3cde7878c98894260dfb5e",
+  "dur": 4.252
+ },
+ "prisoner_status_1_rj": {
+  "hash": "acf32f3ed988802c888fd82b9e17ac0715da4221",
+  "dur": 3.684
+ },
+ "prisoner_status_2_rj": {
+  "hash": "3f2b265670191103deaeb1b8af7f7e9985417715",
+  "dur": 4.255
+ },
+ "prisoner_bolt_1_rj": {
+  "hash": "777717dc022ae2797d8d8a51e4f692d8506ef1ef",
+  "dur": 3.72
+ },
+ "prisoner_bolt_2_rj": {
+  "hash": "e980432fabebc8ce928a375b5093f0a2e5de2059",
+  "dur": 3.104
+ },
+ "trader_sale_1": {
+  "hash": "6612e2bcc4232ba038ee056a26b3dcaacf39bfc7",
+  "dur": 1.816
+ },
+ "trader_sale_2": {
+  "hash": "3ae7054066af4535f1638d5d1d15917364872fbc",
+  "dur": 3.093
+ },
+ "trader_bought_1": {
+  "hash": "2fe29c2f45ce1a23e2583037386813cd6b382df1",
+  "dur": 3.081
+ },
+ "trader_bought_2": {
+  "hash": "f8066b2c398af34024c96326c14d14758f6ea0fb",
+  "dur": 2.71
+ },
+ "trader_broke_1": {
+  "hash": "b8a9c5968491a1f337c54f8a7da1b5e169b79752",
+  "dur": 3.777
+ },
+ "trader_broke_2": {
+  "hash": "3815fefa8d39fd46c2f40dc1ddcd22a1d8de6489",
+  "dur": 2.268
+ },
+ "trader_sale_combine_1": {
+  "hash": "b5a87291cd736b19b99f19818caa705bb825dc76",
+  "dur": 4.219
+ },
+ "trader_sale_combine_2": {
+  "hash": "42e20181d0e8d196f098370a0939a9511b96531f",
+  "dur": 4.486
+ },
+ "trader_bought_combine_1": {
+  "hash": "87833eb7e417627befe834047c281a5a717c2527",
+  "dur": 2.942
+ },
+ "trader_bought_combine_2": {
+  "hash": "c73c69417dccfcd6e99c5cef9737506b3310251e",
+  "dur": 2.919
+ },
+ "trader_broke_combine_1": {
+  "hash": "f2ad5a129edc8320bad573be32fadaf6b4fa9ec8",
+  "dur": 3.836
+ },
+ "trader_broke_combine_2": {
+  "hash": "0a283b99a8b26c9eaa22c76d70dec8aab41c3526",
+  "dur": 3.569
+ },
+ "trader_sale_homestead_1": {
+  "hash": "e50935547b881f115379d2ac1b191bbf2dc6c5f9",
+  "dur": 1.99
+ },
+ "trader_sale_homestead_2": {
+  "hash": "aa68c9a1f593e1945af9dd1ad377ba088c01ff2c",
+  "dur": 2.686
+ },
+ "trader_bought_homestead_1": {
+  "hash": "96e67a0564c7e9b1bc4e151667ca2aba7f290b9e",
+  "dur": 1.838
+ },
+ "trader_bought_homestead_2": {
+  "hash": "4de78021efe67044a22f23f6b428d155c3cd63e1",
+  "dur": 2.407
+ },
+ "trader_broke_homestead_1": {
+  "hash": "d6addc3412e0311e2dd49eaa7952d9621c0b46e0",
+  "dur": 2.477
+ },
+ "trader_broke_homestead_2": {
+  "hash": "ca21dd57e8e34bc9cbbeff2a182edbeddd34ad85",
+  "dur": 2.885
+ },
+ "st_restock_free_1": {
+  "hash": "85d0085ad0136ff9c161ee0129044a3140555a80",
+  "dur": 3.0
+ },
+ "st_restock_free_2": {
+  "hash": "4f8b48883e305d1763ad181bc448bb9fbdf2dc4d",
+  "dur": 3.058
+ },
+ "st_restock_marshals_1": {
+  "hash": "3c95b5fa5db287ccf5b6c48e35ec6da11285ca52",
+  "dur": 2.163
+ },
+ "st_restock_marshals_2": {
+  "hash": "011259494d2eeb10c47fa0eed447e8b117f16aa7",
+  "dur": 1.676
+ },
+ "st_restock_homestead_1": {
+  "hash": "4653870f6bcea07e71fc481fe2ab7b6fa40cfee6",
+  "dur": 3.116
+ },
+ "st_restock_homestead_2": {
+  "hash": "f8ac5049c5d7b96150d9e254ecda696fd6b58bcf",
+  "dur": 3.94
+ },
+ "st_restock_combine_1": {
+  "hash": "22137fcf4bb11e57084b202179d9c647431a7c5d",
+  "dur": 3.093
+ },
+ "st_restock_combine_2": {
+  "hash": "0207627052cded0085492dbe97394be20fcdeafa",
+  "dur": 3.557
+ },
+ "st_restock_devils_1": {
+  "hash": "ca5bbc90c47c21cc02bf3076086d9cd36033d6e4",
+  "dur": 3.743
+ },
+ "st_restock_devils_2": {
+  "hash": "9c6c92f6f582db044226b6e859a3db8403a15f72",
+  "dur": 3.847
+ },
+ "st_restock_redjacks_1": {
+  "hash": "4b4861635f59c675d3176c5bc937acac96d679b7",
+  "dur": 2.919
+ },
+ "st_restock_redjacks_2": {
+  "hash": "a57f665b52847b3bcbce9387460fd2b6b6f6ed9e",
+  "dur": 3.824
+ },
+ "contract_paid_free_1": {
+  "hash": "e2a73e9590d86bfe7cbc42efea9e272740a3c0bc",
+  "dur": 3.894
+ },
+ "contract_paid_free_2": {
+  "hash": "bf9f5bebae5f21da71a290f0223422b84badf55d",
+  "dur": 3.162
+ },
+ "contract_paid_marshals_1": {
+  "hash": "d33deb9d2b26164a3f2b496916a9bcc96dab4dd1",
+  "dur": 2.325
+ },
+ "contract_paid_marshals_2": {
+  "hash": "30e0657293e271f78102aa2a8d9f01807edb8a53",
+  "dur": 2.546
+ },
+ "contract_paid_homestead_1": {
+  "hash": "ee133b26c1f1c92ac3a74dcfd16c287cf23333c9",
+  "dur": 4.102
+ },
+ "contract_paid_homestead_2": {
+  "hash": "1f3da06e96ce49c4307b59112eccda14a11bc0a1",
+  "dur": 2.245
+ },
+ "contract_paid_combine_1": {
+  "hash": "b33f8e9b3a361f9740dd172d3aa766dc55e4bdc6",
+  "dur": 3.29
+ },
+ "contract_paid_combine_2": {
+  "hash": "70a2c2d8066ef5a793dc81aa35b5c8af2ed93c54",
+  "dur": 2.849
+ },
+ "contract_paid_devils_1": {
+  "hash": "8435d07c9596f026813f65059e843d6bccfacf67",
+  "dur": 3.093
+ },
+ "contract_paid_devils_2": {
+  "hash": "b4d2c7a1196c9b9073cb4cfa2874523d42b473cd",
+  "dur": 3.453
+ },
+ "contract_paid_redjacks_1": {
+  "hash": "ba08edbb103258a007d2f873e07ef218e2fd25c3",
+  "dur": 3.29
+ },
+ "contract_paid_redjacks_2": {
+  "hash": "377418682785dc9dc5e68eaf30bc88a6674f1db8",
+  "dur": 2.814
+ },
+ "contract_failed_free_1": {
+  "hash": "8d400ebda5aa21b9011d3a9abbe4cdeb0b346dca",
+  "dur": 3.046
+ },
+ "contract_failed_free_2": {
+  "hash": "ffc9f7f67dc1f18aecc8cb1ef803941e60d27340",
+  "dur": 3.383
+ },
+ "contract_failed_marshals_1": {
+  "hash": "d37309b0bbd24367fd8e05db5ae18eaebb8bdd0e",
+  "dur": 2.515
+ },
+ "contract_failed_marshals_2": {
+  "hash": "026cb8184ab67bc15f95affd4a1ce5c13fa75fcc",
+  "dur": 2.178
+ },
+ "contract_failed_homestead_1": {
+  "hash": "42c702cad6b56b1be2cbd1beab4cb28de36ec074",
+  "dur": 1.92
+ },
+ "contract_failed_homestead_2": {
+  "hash": "da2d335d28abefcd4812e39a7d13ccecf5ca5fa3",
+  "dur": 4.733
+ },
+ "contract_failed_combine_1": {
+  "hash": "5dbd56356f6bce0a6e8e1f2bf25c9f98fa1ab766",
+  "dur": 3.197
+ },
+ "contract_failed_combine_2": {
+  "hash": "54b53630a31c6986b991bd4b9b9ca786e483b1c3",
+  "dur": 2.872
+ },
+ "contract_failed_devils_1": {
+  "hash": "0b7e4f21913a04ecf4cc413d1ee5999ad1dd0c84",
+  "dur": 3.545
+ },
+ "contract_failed_devils_2": {
+  "hash": "b6d6d595d73731e6dedf9abbca5e875fd21293db",
+  "dur": 3.743
+ },
+ "contract_failed_redjacks_1": {
+  "hash": "063afb251a6c03dc84a4ab82136a96ae51eb158c",
+  "dur": 2.524
+ },
+ "contract_failed_redjacks_2": {
+  "hash": "cdd6fdbed1275ac6ca24ece2dcc9c2586b3947c8",
+  "dur": 2.756
+ },
+ "standing_up_free_1": {
+  "hash": "e0732947c590eb43ecfb9d1593601947add97810",
+  "dur": 3.093
+ },
+ "standing_up_free_2": {
+  "hash": "dc7c9fb269e65fc4e1b963c09f4cbd878e69a2c7",
+  "dur": 2.768
+ },
+ "standing_up_marshals_1": {
+  "hash": "24a658c2fc11375510daa1dabb1b9da30b909bf0",
+  "dur": 2.755
+ },
+ "standing_up_marshals_2": {
+  "hash": "33b5842993d70be15679f1e37009d4413109ffb9",
+  "dur": 2.21
+ },
+ "standing_up_homestead_1": {
+  "hash": "e66381dfdec3ea36100074b01437b4683a2c7683",
+  "dur": 3.904
+ },
+ "standing_up_homestead_2": {
+  "hash": "289e2ac9d90882d04b205c1c8bd2c6166dfa713a",
+  "dur": 3.185
+ },
+ "standing_up_combine_1": {
+  "hash": "939db790cc2f90e0b39d015ef7d1252eb839a84b",
+  "dur": 2.315
+ },
+ "standing_up_combine_2": {
+  "hash": "26a8ae0d7d912a116a7e9483eec3f4d01beefe00",
+  "dur": 2.001
+ },
+ "standing_up_devils_1": {
+  "hash": "993aebf71ac7881e3c2e88f9055048a278c51d34",
+  "dur": 3.627
+ },
+ "standing_up_devils_2": {
+  "hash": "02a5c9656150091a7c6b12215106f2ac14f3baec",
+  "dur": 2.93
+ },
+ "standing_up_redjacks_1": {
+  "hash": "09c0e728dbff963238cb4faca4a2c8bcd07b13bd",
+  "dur": 3.081
+ },
+ "standing_up_redjacks_2": {
+  "hash": "1c85324e1cb0744d74d4b51737d73b3c76b709e8",
+  "dur": 2.93
+ },
+ "standing_down_free_1": {
+  "hash": "5ff26e6faa3e808e97311910481df99a32d918f5",
+  "dur": 3.383
+ },
+ "standing_down_free_2": {
+  "hash": "34f74d4a642ef6f04202220d6400af50106ee71a",
+  "dur": 2.744
+ },
+ "standing_down_marshals_1": {
+  "hash": "48c6e81ebb5a12ed6757bb5293a72962a73ef3c9",
+  "dur": 1.967
+ },
+ "standing_down_marshals_2": {
+  "hash": "fd52c85fb503fb3a9996faa6a838cc3309ccce90",
+  "dur": 2.164
+ },
+ "standing_down_homestead_1": {
+  "hash": "2353f44d9efb34e447e456537e9d19b980e32051",
+  "dur": 3.443
+ },
+ "standing_down_homestead_2": {
+  "hash": "10701a4452b96064585531d4d96ec6eb11289169",
+  "dur": 2.501
+ },
+ "standing_down_combine_1": {
+  "hash": "37f2c40628e5d1fb6438dbe885e92ceb574b0f9c",
+  "dur": 2.408
+ },
+ "standing_down_combine_2": {
+  "hash": "5f9f5091975dff0e09a760e58308d2a11ed8e3a4",
+  "dur": 2.141
+ },
+ "standing_down_devils_1": {
+  "hash": "7e02cdc033e372939640d72196f9aaaec01f7709",
+  "dur": 2.64
+ },
+ "standing_down_devils_2": {
+  "hash": "7ef16b066ac9ef01921f116028fb602a2eb48b06",
+  "dur": 2.617
+ },
+ "standing_down_redjacks_1": {
+  "hash": "7701d71750c085ce77e5561de6fec823839ac33d",
+  "dur": 3.162
+ },
+ "standing_down_redjacks_2": {
+  "hash": "6eee630a61a9aa79fb848554dcde36d80ebc9da9",
+  "dur": 3.244
+ },
+ "bounty_posted_marshals_1": {
+  "hash": "73e9d0ad8f688e02eb2991ff91a9f32da07d2faf",
+  "dur": 3.406
+ },
+ "bounty_posted_marshals_2": {
+  "hash": "23434b3c76f578eb5431199f80c2702167d386fa",
+  "dur": 3.235
+ },
+ "bounty_posted_redjacks_1": {
+  "hash": "12646ef98e9f0f6eef7ef3cf3de513e33aad3f8d",
+  "dur": 3.453
+ },
+ "bounty_posted_redjacks_2": {
+  "hash": "d96fd183e3c69230778e6bc3500f886c8c31d3de",
+  "dur": 3.337
+ },
+ "fighter_lost_1": {
+  "hash": "6ec25c4745f2204bc54aa13479b95ce4cc8ae179",
+  "dur": 4.99
+ },
+ "fighter_lost_2": {
+  "hash": "ce4b48998e38b3db455fd689fd0be0f29a98e27d",
+  "dur": 4.814
+ },
+ "platform_hail_free_1": {
+  "hash": "9ff90247730d71a0f240f800d7d709078276c1eb",
+  "dur": 3.836
+ },
+ "platform_hail_marshals_1": {
+  "hash": "f7366818da212851e4d01cfa740dad89808c9945",
+  "dur": 3.335
+ },
+ "platform_hail_homestead_1": {
+  "hash": "0d1eac8394a0250eb3603d1e5c834e5209d89e88",
+  "dur": 3.673
+ },
+ "platform_hail_combine_1": {
+  "hash": "baf696a3a7c97a8581ed80f749a6a5db3eaea392",
+  "dur": 3.534
+ },
+ "platform_hail_devils_1": {
+  "hash": "dacd97262d9cb482ca2ae323b266065a344bca4c",
+  "dur": 3.859
+ },
+ "platform_hail_redjacks_1": {
+  "hash": "75fbb79caaf681491fc78326328c2aa51560064e",
+  "dur": 3.418
+ },
+ "chapter_failed_1": {
+  "hash": "88b652473a087eab6edefb6595b8938c97547aea",
+  "dur": 3.478
+ },
+ "chapter_failed_2": {
+  "hash": "bc6b4a1d014ac8da37b8b566e27a3afb47f58ce4",
+  "dur": 4.291
+ },
+ "pirate_claim_9": {
+  "hash": "583d2b3f4bbcf68a99baefa57592d827295505c0",
+  "dur": 2.895
+ },
+ "pirate_claim_9_rj": {
+  "hash": "cdc8344251975f9e8adcaa9766f6555e9b8f8594",
+  "dur": 4.091
+ },
+ "pirate_claim_10": {
+  "hash": "45b3a726da8d82a3a07f8729336995571d442673",
+  "dur": 2.234
+ },
+ "pirate_claim_10_rj": {
+  "hash": "fab7bfcdb5f6bbb68e31c006837e8f13109a2a03",
+  "dur": 2.733
+ },
+ "pirate_claim_11": {
+  "hash": "05ecede00dbb6cca985bf3b7e61cc2b2331bedc4",
+  "dur": 2.814
+ },
+ "pirate_claim_11_rj": {
+  "hash": "ea0062c331c8da1e572c15299eb07f3259169ec1",
+  "dur": 3.766
+ },
+ "truce_broken_1": {
+  "hash": "579917d4f2cd040f3771d877bd882c94b9e5e7bd",
+  "dur": 2.071
+ },
+ "truce_broken_2": {
+  "hash": "b4f6f2cc0752856d820cec41837ec77722b1f101",
+  "dur": 2.199
+ },
+ "truce_broken_1_rj": {
+  "hash": "bd51f3e51f9d90b7a23836457bac0f3fda193a27",
+  "dur": 2.419
+ },
+ "truce_broken_2_rj": {
+  "hash": "05d2078c2444f99fc5a0cd9a309475bb5f53c5d2",
+  "dur": 2.443
+ },
+ "parley_timeout_1": {
+  "hash": "0823313642901f29eb84d10aed62d58013133ea8",
+  "dur": 0.829
+ },
+ "parley_timeout_2": {
+  "hash": "57b46f257ca452820742a63c188e2d7805ce8ca2",
+  "dur": 2.094
+ },
+ "parley_timeout_3": {
+  "hash": "dc62e171492060474a0b42104856c39ab1d8cd1e",
+  "dur": 1.444
+ },
+ "parley_timeout_1_rj": {
+  "hash": "38b264c3a8e5876f7e6dba2fafbd66347dba8461",
+  "dur": 1.235
+ },
+ "parley_timeout_2_rj": {
+  "hash": "119ab61e4b79642e2449871131bf16523fa62f77",
+  "dur": 2.605
+ },
+ "parley_timeout_3_rj": {
+  "hash": "6d8bca2d544f9cff452076b842c16047130bdac5",
+  "dur": 1.839
+ },
+ "ceasefire_ignored_1": {
+  "hash": "889b1e05422e62f6340d4f68a26e73c83001eaef",
+  "dur": 2.013
+ },
+ "ceasefire_ignored_2": {
+  "hash": "8dada590e5548a82717b667a0ecc121c8c9a98db",
+  "dur": 2.176
+ },
+ "ceasefire_ignored_1_rj": {
+  "hash": "3fef7f2ab90eadc0a4189caa710120594e1a166f",
+  "dur": 3.244
+ },
+ "ceasefire_ignored_2_rj": {
+  "hash": "36920b3f12c09c04ce23d230903f62adfa92ba2c",
+  "dur": 2.64
+ },
+ "civ_attacked_1": {
+  "hash": "67a9dc17bffb34eda3be322fb52b4dbccfc9cab5",
+  "dur": 1.978
+ },
+ "civ_attacked_2": {
+  "hash": "5d5068a35d9478ec47f798261513d0086f9de01f",
+  "dur": 2.036
+ },
+ "civ_attacked_3": {
+  "hash": "ed668bf8e1024ea755b414e3da77c2b429a05ab8",
+  "dur": 2.303
+ },
+ "marshal_lost_1": {
+  "hash": "e161b51baa2acaba36004db70726bad998f51fdf",
+  "dur": 2.537
+ },
+ "marshal_lost_2": {
+  "hash": "4dce8448798be9c3c97e36b31214f89e9fe40e71",
+  "dur": 3.129
+ },
+ "hunter_offer_1": {
+  "hash": "69a145e6da252d71024cc85654602f0fa5595c8d",
+  "dur": 5.322
+ },
+ "hunter_offer_2": {
+  "hash": "c8515c1e748453d313ef61cd575fefd77b48a956",
+  "dur": 4.056
+ },
+ "hunter_short_1": {
+  "hash": "8f266046b4bfc706b1186ceac8b77f7921ea03ca",
+  "dur": 2.489
+ },
+ "hunter_short_2": {
+  "hash": "61443c2aea853649535250d7bab81ebcd7956faf",
+  "dur": 3.58
+ },
+ "hunter_clear_1": {
+  "hash": "9c3700dd9bdb50323ddcf1dbe70005682e36bf93",
+  "dur": 5.981
+ },
+ "hunter_clear_2": {
+  "hash": "987e61a85ec273cb380ecd9a72eb4cde04ed0538",
+  "dur": 4.404
+ },
+ "miner_transit_2": {
+  "hash": "86ac39b9686094ac81850a8854a3181f5983fc4f",
+  "dur": 2.222
+ },
+ "trader_soldout_1": {
+  "hash": "f277ee56789961458d9539187f1f65972bffaf59",
+  "dur": 2.384
+ },
+ "trader_soldout_2": {
+  "hash": "6788ba5ed89ecae948fde184136f97fda292c084",
+  "dur": 1.897
+ },
+ "trader_soldout_combine_1": {
+  "hash": "07c3ee0baa0680b7162190dbf9024ddba7d28aee",
+  "dur": 2.303
+ },
+ "trader_soldout_homestead_1": {
+  "hash": "95118c3946cfb039df664111b03f191ce2156a63",
+  "dur": 2.001
+ },
+ "trader_whatgot_1": {
+  "hash": "3e9c1a0c293bf23d143174bfc1439af3bcdc9bae",
+  "dur": 1.595
+ },
+ "trader_whatgot_2": {
+  "hash": "c9d1c4ab19dec855475c9535c6b4c9e455183a7f",
+  "dur": 1.734
+ },
+ "trader_whatgot_combine_1": {
+  "hash": "a29af3eda27e63dd0a68a7ad565494821d83a30c",
+  "dur": 2.187
+ },
+ "trader_whatgot_homestead_1": {
+  "hash": "2658f06b9c83dd0c159eb1191676cb98f4d03ca5",
+  "dur": 1.328
+ },
+ "story_hope_depart": {
+  "hash": "5dcb7d92c139954212b103d6db4f151381fa5019",
+  "dur": 2.176
+ },
+ "story_hope_jump": {
+  "hash": "e75d2e0ec164130db5849705f82116d5264d82d5",
+  "dur": 3.824
+ },
+ "story_patience_ambush": {
+  "hash": "6fde5ddbbb78ae7ded09a037becdd4ae163dab8f",
+  "dur": 1.804
+ },
+ "story_crane_claim": {
+  "hash": "b3a300a3a807b47bd9c10ecacf4fb808bd1d16d5",
+  "dur": 5.345
+ },
+ "story_okafor_kane_dead": {
+  "hash": "e8922ca8b4ecd5020e5b59a21decb6cecb0e9f9a",
+  "dur": 2.222
+ },
+ "story_okafor_kane_caught": {
+  "hash": "79c432ad65506cea2be7e5df992d3b62e2445013",
+  "dur": 2.083
+ },
+ "merc_hired_1": {
+  "hash": "3db40f73f8a3507c4841f850629e780a8d6781a8",
+  "dur": 2.919
+ },
+ "merc_hired_2": {
+  "hash": "71891338eee286fc172e316764ea84c94f1b49ca",
+  "dur": 2.501
+ },
+ "merc_hired_3": {
+  "hash": "2abefacbe0cb9b8fa48d71a64c8693ead8a92210",
+  "dur": 2.164
+ },
+ "merc_launch_1": {
+  "hash": "4c34e468da83a5bbfb416a75fdafd051a7e5b88a",
+  "dur": 2.315
+ },
+ "merc_launch_2": {
+  "hash": "c5458d39ab11248f0d171e025367575b4b987547",
+  "dur": 2.083
+ },
+ "merc_launch_3": {
+  "hash": "b3ef418a51811b150e833665f55f6faedb107391",
+  "dur": 2.106
+ },
+ "merc_recall_1": {
+  "hash": "1405d7fd54dac0bcb5303cd29553b7acaed2e244",
+  "dur": 1.212
+ },
+ "merc_recall_2": {
+  "hash": "cb5b60eca69f05a58263c86a69a0b82968d78982",
+  "dur": 2.315
+ },
+ "merc_recall_3": {
+  "hash": "4717be3d339c10fd2257cd4f15f1c36b97ad9f11",
+  "dur": 2.431
+ },
+ "merc_status_1": {
+  "hash": "ed9de153c4465930ff9d712bfbca8fc0ded20f00",
+  "dur": 1.769
+ },
+ "merc_status_2": {
+  "hash": "cc64f3266464a48b415de44329b496039a6b9f48",
+  "dur": 2.001
+ },
+ "merc_status_3": {
+  "hash": "5765f81d2b50753b2eb6540e392f0c2b8b6f1e6c",
+  "dur": 2.57
+ },
+ "merc_bye_1": {
+  "hash": "088205006a782f0d00adb56b5683fafec8749056",
+  "dur": 2.977
+ },
+ "merc_bye_2": {
+  "hash": "8cd5d14059e363df30a52c25d8113fd1902cd78f",
+  "dur": 2.779
+ },
+ "merc_bye_3": {
+  "hash": "8df03faf53227d45139613fe1fcd803629beddd2",
+  "dur": 3.069
+ },
+ "merc_broke_1": {
+  "hash": "f8badcb0231ba864d91455f6921e7586336c5b76",
+  "dur": 2.883
+ },
+ "merc_broke_2": {
+  "hash": "9aff4dc88779d2fb7f1bd39e792253b2320f1bce",
+  "dur": 3.729
+ },
+ "merc_broke_3": {
+  "hash": "af1515794170ca148375eac345f5ba858f181efc",
+  "dur": 2.871
+ },
+ "merc_pickup_1": {
+  "hash": "8321c12874b288f4979bcffb7626656c37cdf38a",
+  "dur": 3.406
+ },
+ "merc_pickup_2": {
+  "hash": "5a6a638b8d5eeb9a38d7827c845c53c7c820141e",
+  "dur": 4.056
+ },
+ "merc_lost_1": {
+  "hash": "9c1fc42fa85070f1e63cdcb1e92e758fa6c5286d",
+  "dur": 2.443
+ },
+ "merc_lost_2": {
+  "hash": "31b84758384dc3d1da181d14549cca19a6101e4a",
+  "dur": 3.293
+ }
+}
